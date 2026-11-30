@@ -1,0 +1,3 @@
+# Phase 3: Product experiences
+
+First visual redesign batch using approved responsive product captures and static synthetic Maple Street Auto data. Scheduling, Birdseye, Ticket Command Center, FOH workflow, Create Ticket and Customer Legacy have distinct interactive experiences. All interactions stay in browser state; no production API or database access. Legacy large-business/fleet views use actual captures rather than fabricating missing full records. Remaining timing, analytics, communications and professional ecosystem experiences need a further pass. No production release authorized. Browser and type/build verification remain required.

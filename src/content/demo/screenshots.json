@@ -1,0 +1,672 @@
+[
+  {
+    "id": "dayboard-dark-desktop",
+    "src": "/marketing/screenshots/dayboard/dayboard-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/dayboard/dayboard-dark-desktop-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-dark-desktop-1280w.webp 1280w, /marketing/screenshots/dayboard/dayboard-dark-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "dayboard-dark-phone",
+    "src": "/marketing/screenshots/dayboard/dayboard-dark-phone.webp",
+    "srcSet": "/marketing/screenshots/dayboard/dayboard-dark-phone-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-dark-phone.webp 1170w",
+    "width": 1170,
+    "height": 2532,
+    "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+    "theme": "dark",
+    "device": "phone"
+  },
+  {
+    "id": "dayboard-dark-tablet",
+    "src": "/marketing/screenshots/dayboard/dayboard-dark-tablet.webp",
+    "srcSet": "/marketing/screenshots/dayboard/dayboard-dark-tablet-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-dark-tablet-1280w.webp 1280w, /marketing/screenshots/dayboard/dayboard-dark-tablet.webp 1668w",
+    "width": 1668,
+    "height": 2388,
+    "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+    "theme": "dark",
+    "device": "tablet"
+  },
+  {
+    "id": "dayboard-light-desktop",
+    "src": "/marketing/screenshots/dayboard/dayboard-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/dayboard/dayboard-light-desktop-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-light-desktop-1280w.webp 1280w, /marketing/screenshots/dayboard/dayboard-light-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "dayboard-light-phone",
+    "src": "/marketing/screenshots/dayboard/dayboard-light-phone.webp",
+    "srcSet": "/marketing/screenshots/dayboard/dayboard-light-phone-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-light-phone.webp 1170w",
+    "width": 1170,
+    "height": 2532,
+    "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+    "theme": "light",
+    "device": "phone"
+  },
+  {
+    "id": "tcc-overview-dark-desktop",
+    "src": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "tcc-overview-dark-phone",
+    "src": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-phone.webp",
+    "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-phone-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-phone.webp 1170w",
+    "width": 1170,
+    "height": 2532,
+    "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+    "theme": "dark",
+    "device": "phone"
+  },
+  {
+    "id": "tcc-overview-dark-tablet",
+    "src": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet.webp",
+    "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet.webp 1668w",
+    "width": 1668,
+    "height": 2388,
+    "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+    "theme": "dark",
+    "device": "tablet"
+  },
+  {
+    "id": "tcc-overview-light-desktop",
+    "src": "/marketing/screenshots/ticket-command-center/tcc-overview-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-light-desktop-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-overview-light-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "tcc-overview-light-phone",
+    "src": "/marketing/screenshots/ticket-command-center/tcc-overview-light-phone.webp",
+    "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-light-phone-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-light-phone.webp 1170w",
+    "width": 1170,
+    "height": 2532,
+    "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+    "theme": "light",
+    "device": "phone"
+  },
+  {
+    "id": "tcc-work-dark-desktop",
+    "src": "/marketing/screenshots/ticket-command-center/tcc-work-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/ticket-command-center/tcc-work-dark-desktop-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-work-dark-desktop-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-work-dark-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Work section: jobs, technician, timing",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "tcc-work-light-desktop",
+    "src": "/marketing/screenshots/ticket-command-center/tcc-work-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/ticket-command-center/tcc-work-light-desktop-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-work-light-desktop-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-work-light-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Work section: jobs, technician, timing",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "foh-dark-desktop",
+    "src": "/marketing/screenshots/foh-workboard/foh-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/foh-workboard/foh-dark-desktop-640w.webp 640w, /marketing/screenshots/foh-workboard/foh-dark-desktop-1280w.webp 1280w, /marketing/screenshots/foh-workboard/foh-dark-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Waiting / With shop / Closeout lanes; advisor and custody on every card",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "foh-dark-phone",
+    "src": "/marketing/screenshots/foh-workboard/foh-dark-phone.webp",
+    "srcSet": "/marketing/screenshots/foh-workboard/foh-dark-phone-640w.webp 640w, /marketing/screenshots/foh-workboard/foh-dark-phone.webp 1170w",
+    "width": 1170,
+    "height": 2532,
+    "composition": "Waiting / With shop / Closeout lanes; advisor and custody on every card",
+    "theme": "dark",
+    "device": "phone"
+  },
+  {
+    "id": "foh-dark-tablet",
+    "src": "/marketing/screenshots/foh-workboard/foh-dark-tablet.webp",
+    "srcSet": "/marketing/screenshots/foh-workboard/foh-dark-tablet-640w.webp 640w, /marketing/screenshots/foh-workboard/foh-dark-tablet-1280w.webp 1280w, /marketing/screenshots/foh-workboard/foh-dark-tablet.webp 1668w",
+    "width": 1668,
+    "height": 2388,
+    "composition": "Waiting / With shop / Closeout lanes; advisor and custody on every card",
+    "theme": "dark",
+    "device": "tablet"
+  },
+  {
+    "id": "foh-light-desktop",
+    "src": "/marketing/screenshots/foh-workboard/foh-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/foh-workboard/foh-light-desktop-640w.webp 640w, /marketing/screenshots/foh-workboard/foh-light-desktop-1280w.webp 1280w, /marketing/screenshots/foh-workboard/foh-light-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Waiting / With shop / Closeout lanes; advisor and custody on every card",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "cta-dark-desktop",
+    "src": "/marketing/screenshots/create-ticket/cta-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/create-ticket/cta-dark-desktop-640w.webp 640w, /marketing/screenshots/create-ticket/cta-dark-desktop-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-dark-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Complete intake on one page",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "cta-dark-phone",
+    "src": "/marketing/screenshots/create-ticket/cta-dark-phone.webp",
+    "srcSet": "/marketing/screenshots/create-ticket/cta-dark-phone-640w.webp 640w, /marketing/screenshots/create-ticket/cta-dark-phone.webp 1170w",
+    "width": 1170,
+    "height": 2532,
+    "composition": "Complete intake on one page",
+    "theme": "dark",
+    "device": "phone"
+  },
+  {
+    "id": "cta-dark-tablet",
+    "src": "/marketing/screenshots/create-ticket/cta-dark-tablet.webp",
+    "srcSet": "/marketing/screenshots/create-ticket/cta-dark-tablet-640w.webp 640w, /marketing/screenshots/create-ticket/cta-dark-tablet-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-dark-tablet.webp 1668w",
+    "width": 1668,
+    "height": 2388,
+    "composition": "Complete intake on one page",
+    "theme": "dark",
+    "device": "tablet"
+  },
+  {
+    "id": "cta-discovery-dark-desktop",
+    "src": "/marketing/screenshots/create-ticket/cta-discovery-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/create-ticket/cta-discovery-dark-desktop-640w.webp 640w, /marketing/screenshots/create-ticket/cta-discovery-dark-desktop-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-discovery-dark-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Existing-customer discovery while typing",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "cta-discovery-light-desktop",
+    "src": "/marketing/screenshots/create-ticket/cta-discovery-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/create-ticket/cta-discovery-light-desktop-640w.webp 640w, /marketing/screenshots/create-ticket/cta-discovery-light-desktop-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-discovery-light-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Existing-customer discovery while typing",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "cta-light-desktop",
+    "src": "/marketing/screenshots/create-ticket/cta-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/create-ticket/cta-light-desktop-640w.webp 640w, /marketing/screenshots/create-ticket/cta-light-desktop-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-light-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Complete intake on one page",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "birdseye-dark-desktop",
+    "src": "/marketing/screenshots/birdseye/birdseye-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/birdseye/birdseye-dark-desktop-640w.webp 640w, /marketing/screenshots/birdseye/birdseye-dark-desktop-1280w.webp 1280w, /marketing/screenshots/birdseye/birdseye-dark-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Shop floor geometry: bays, parking, vehicle status",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "birdseye-dark-tablet",
+    "src": "/marketing/screenshots/birdseye/birdseye-dark-tablet.webp",
+    "srcSet": "/marketing/screenshots/birdseye/birdseye-dark-tablet-640w.webp 640w, /marketing/screenshots/birdseye/birdseye-dark-tablet-1280w.webp 1280w, /marketing/screenshots/birdseye/birdseye-dark-tablet.webp 1668w",
+    "width": 1668,
+    "height": 2388,
+    "composition": "Shop floor geometry: bays, parking, vehicle status",
+    "theme": "dark",
+    "device": "tablet"
+  },
+  {
+    "id": "birdseye-light-desktop",
+    "src": "/marketing/screenshots/birdseye/birdseye-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/birdseye/birdseye-light-desktop-640w.webp 640w, /marketing/screenshots/birdseye/birdseye-light-desktop-1280w.webp 1280w, /marketing/screenshots/birdseye/birdseye-light-desktop.webp 1440w",
+    "width": 1440,
+    "height": 900,
+    "composition": "Shop floor geometry: bays, parking, vehicle status",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-family-detail-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop.webp 2636w",
+    "width": 2636,
+    "height": 1498,
+    "composition": "Detail: focused generation and children with vehicles and households",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-family-detail-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop.webp 2636w",
+    "width": 2636,
+    "height": 1498,
+    "composition": "Detail: focused generation and children with vehicles and households",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-family-inspector-person-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2356,
+    "composition": "Interactive: selected family member with recorded relationships, accounts and vehicles",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-family-inspector-person-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2356,
+    "composition": "Interactive: selected family member with recorded relationships, accounts and vehicles",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-family-inspector-vehicle-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2104,
+    "composition": "Interactive: selected vehicle with recorded owner and service history",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-family-inspector-vehicle-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2104,
+    "composition": "Interactive: selected vehicle with recorded owner and service history",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-family-overview-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1824,
+    "composition": "Tree overview: three generations, partners, households, vehicles",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-family-overview-dark-phone",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-phone.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-phone-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-phone.webp 1170w",
+    "width": 1170,
+    "height": 2532,
+    "composition": "Phone: the stacked Legacy layout, generations as sections",
+    "theme": "dark",
+    "device": "phone"
+  },
+  {
+    "id": "legacy-family-overview-dark-tablet",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet.webp 1504w",
+    "width": 1504,
+    "height": 1496,
+    "composition": "Tree on tablet: three generations around the focused customer (canvas, readable zoom)",
+    "theme": "dark",
+    "device": "tablet"
+  },
+  {
+    "id": "legacy-family-overview-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1824,
+    "composition": "Tree overview: three generations, partners, households, vehicles",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-groups-detail-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop.webp 2636w",
+    "width": 2636,
+    "height": 1686,
+    "composition": "Detail: the two fleet groups and their drivers with vehicles",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-groups-detail-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop.webp 2636w",
+    "width": 2636,
+    "height": 1686,
+    "composition": "Detail: the two fleet groups and their drivers with vehicles",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-groups-inspector-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2356,
+    "composition": "Interactive: selected fleet group with its members",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-groups-inspector-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2356,
+    "composition": "Interactive: selected fleet group with its members",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-groups-overview-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2100,
+    "composition": "Tree overview: two fleet groups, 21 employees and drivers, unassigned vehicles, membership of a shared co-op fleet account",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-groups-overview-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2100,
+    "composition": "Tree overview: two fleet groups, 21 employees and drivers, unassigned vehicles, membership of a shared co-op fleet account",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-hale-inspector-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2100,
+    "composition": "Interactive: selected fleet operator with the vehicles he shares with drivers",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-hale-inspector-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2100,
+    "composition": "Interactive: selected fleet operator with the vehicles he shares with drivers",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-hale-overview-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2100,
+    "composition": "Tree overview: business contact and fleet operator, drivers, shared work vehicles",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-fleet-hale-overview-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2100,
+    "composition": "Tree overview: business contact and fleet operator, drivers, shared work vehicles",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-detail-drivers-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop.webp 2636w",
+    "width": 2636,
+    "height": 1686,
+    "composition": "Detail: employees with their assigned work vehicles",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-detail-drivers-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop.webp 2636w",
+    "width": 2636,
+    "height": 1686,
+    "composition": "Detail: employees with their assigned work vehicles",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-detail-unassigned-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop.webp 2636w",
+    "width": 2636,
+    "height": 1686,
+    "composition": "Detail: last driver rows and the unassigned business vehicles",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-detail-unassigned-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop.webp 2636w",
+    "width": 2636,
+    "height": 1686,
+    "composition": "Detail: last driver rows and the unassigned business vehicles",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-inspector-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2140,
+    "composition": "Interactive: selected employee with two assigned vehicles",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-inspector-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2140,
+    "composition": "Interactive: selected employee with two assigned vehicles",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-overview-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2100,
+    "composition": "Readable overview at scale: 102 employees and drivers, 106 vehicles (sections collapse with \"Show all\")",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-overview-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 2100,
+    "composition": "Readable overview at scale: 102 employees and drivers, 106 vehicles (sections collapse with \"Show all\")",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-overview-light-phone",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-phone.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-phone-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-light-phone.webp 1170w",
+    "width": 1170,
+    "height": 2532,
+    "composition": "Phone: large business in the stacked layout (business card, employees and drivers)",
+    "theme": "light",
+    "device": "phone"
+  },
+  {
+    "id": "legacy-large-business-search-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1600,
+    "composition": "Navigation at scale: finding employees by name in a 102-person tree",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-large-business-search-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1600,
+    "composition": "Navigation at scale: finding employees by name in a 102-person tree",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-shared-inspector-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1240,
+    "composition": "Interactive: selected member business of the shared fleet account",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-shared-inspector-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1240,
+    "composition": "Interactive: selected member business of the shared fleet account",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-shared-overview-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1240,
+    "composition": "Tree overview: the shared fleet co-op administrator and its member business",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-shared-overview-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1240,
+    "composition": "Tree overview: the shared fleet co-op administrator and its member business",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-small-business-inspector-employee-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1516,
+    "composition": "Interactive: selected employee with driver assignments",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-small-business-inspector-employee-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1516,
+    "composition": "Interactive: selected employee with driver assignments",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-small-business-inspector-vehicle-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1656,
+    "composition": "Interactive: selected unassigned business vehicle",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-small-business-inspector-vehicle-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1656,
+    "composition": "Interactive: selected unassigned business vehicle",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-small-business-overview-dark-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1496,
+    "composition": "Tree overview: business, employees, assigned work vehicles, unassigned vehicle",
+    "theme": "dark",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-small-business-overview-light-desktop",
+    "src": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop.webp 2704w",
+    "width": 2704,
+    "height": 1496,
+    "composition": "Tree overview: business, employees, assigned work vehicles, unassigned vehicle",
+    "theme": "light",
+    "device": "desktop"
+  },
+  {
+    "id": "legacy-small-business-overview-light-tablet",
+    "src": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet.webp",
+    "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet.webp 1504w",
+    "width": 1504,
+    "height": 962,
+    "composition": "Tree on tablet: business, employees with work vehicles, unassigned vehicle (canvas)",
+    "theme": "light",
+    "device": "tablet"
+  }
+]

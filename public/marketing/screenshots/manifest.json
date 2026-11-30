@@ -1,0 +1,3628 @@
+{
+  "schema": "optibay.marketing-screenshots/v1",
+  "generated": "2026-11-30",
+  "productionSha": "8983d1cdd",
+  "data": "Synthetic demo shop \"Maple Street Auto\" and synthetic Customer Legacy scenarios only.",
+  "pngArchive": "Original PNGs are kept in the local archive (OptibayAI-marketing-screenshots/<sha>/…), not in this repository.",
+  "encoding": {
+    "format": "webp",
+    "responsiveWidths": [
+      640,
+      1280,
+      1920
+    ],
+    "responsiveQuality": 0.85,
+    "fullResolutionQuality": 0.94,
+    "encoder": "Chromium canvas (Playwright)"
+  },
+  "counts": {
+    "total": 67,
+    "byInterface": {
+      "Dayboard": 5,
+      "Ticket Command Center": 7,
+      "FOH Workboard": 4,
+      "Create Ticket": 6,
+      "Birdseye": 3,
+      "Customer Legacy": 42
+    },
+    "variants": 231,
+    "bySource": {
+      "refreshed-8983d1cdd": 16,
+      "original-6f8127ded": 9,
+      "legacy-supplemental": 42
+    }
+  },
+  "excluded": [
+    {
+      "file": "6f8127ded/legacy-family-dark-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-small-business-dark-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-fleet-groups-dark-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-large-business-dark-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-shared-dark-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-inspector-dark-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-family-light-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-small-business-light-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-fleet-groups-light-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-large-business-light-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-shared-light-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-inspector-light-desktop.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-family-dark-tablet.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-family-dark-phone.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    },
+    {
+      "file": "6f8127ded/legacy-family-light-phone.png",
+      "reason": "original Customer Legacy capture cuts off the tree; superseded by the supplemental compositions"
+    }
+  ],
+  "images": [
+    {
+      "id": "dayboard-dark-desktop",
+      "interface": "Dayboard",
+      "directory": "/marketing/screenshots/dayboard/",
+      "scenario": "dayboard",
+      "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/dayboard-dark-desktop.png",
+        "bytes": 224558,
+        "sha256": "4ad4d86ce0afffa5a283f74319d7ab8773ef2f70a3440f7806f069d4d973d528"
+      },
+      "src": "/marketing/screenshots/dayboard/dayboard-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/dayboard/dayboard-dark-desktop-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-dark-desktop-1280w.webp 1280w, /marketing/screenshots/dayboard/dayboard-dark-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 29984,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 86936,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-dark-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 147944,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "dayboard-dark-phone",
+      "interface": "Dayboard",
+      "directory": "/marketing/screenshots/dayboard/",
+      "scenario": "dayboard",
+      "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+      "theme": "dark",
+      "device": "phone",
+      "viewport": "phone 390×844",
+      "width": 1170,
+      "height": 2532,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/dayboard-dark-phone.png",
+        "bytes": 232934,
+        "sha256": "9eebcaca69395cb80b831a20cb6aaf43648f2069136fcca1f9f6e59a14d9be3d"
+      },
+      "src": "/marketing/screenshots/dayboard/dayboard-dark-phone.webp",
+      "srcSet": "/marketing/screenshots/dayboard/dayboard-dark-phone-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-dark-phone.webp 1170w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-dark-phone-640w.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 54154,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-dark-phone.webp",
+          "width": 1170,
+          "height": 2532,
+          "bytes": 150544,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "dayboard-dark-tablet",
+      "interface": "Dayboard",
+      "directory": "/marketing/screenshots/dayboard/",
+      "scenario": "dayboard",
+      "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+      "theme": "dark",
+      "device": "tablet",
+      "viewport": "tablet 834×1194",
+      "width": 1668,
+      "height": 2388,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/dayboard-dark-tablet.png",
+        "bytes": 397848,
+        "sha256": "d9f0e221b76553aa0781da2198d50c1fbbb0a41f430c5e892f81e2371512388a"
+      },
+      "src": "/marketing/screenshots/dayboard/dayboard-dark-tablet.webp",
+      "srcSet": "/marketing/screenshots/dayboard/dayboard-dark-tablet-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-dark-tablet-1280w.webp 1280w, /marketing/screenshots/dayboard/dayboard-dark-tablet.webp 1668w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-dark-tablet-640w.webp",
+          "width": 640,
+          "height": 916,
+          "bytes": 52958,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-dark-tablet-1280w.webp",
+          "width": 1280,
+          "height": 1833,
+          "bytes": 135192,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-dark-tablet.webp",
+          "width": 1668,
+          "height": 2388,
+          "bytes": 261544,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "dayboard-light-desktop",
+      "interface": "Dayboard",
+      "directory": "/marketing/screenshots/dayboard/",
+      "scenario": "dayboard",
+      "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/dayboard-light-desktop.png",
+        "bytes": 211485,
+        "sha256": "8df2b5a1363a906ac94815891f40b25e5e92e316758cd65d8a89df00ab33919e"
+      },
+      "src": "/marketing/screenshots/dayboard/dayboard-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/dayboard/dayboard-light-desktop-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-light-desktop-1280w.webp 1280w, /marketing/screenshots/dayboard/dayboard-light-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-light-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 29644,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 84938,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-light-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 153328,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "dayboard-light-phone",
+      "interface": "Dayboard",
+      "directory": "/marketing/screenshots/dayboard/",
+      "scenario": "dayboard",
+      "composition": "Technicians, repair orders, scheduling attention, consistent TicketCard timing",
+      "theme": "light",
+      "device": "phone",
+      "viewport": "phone 390×844",
+      "width": 1170,
+      "height": 2532,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/dayboard-light-phone.png",
+        "bytes": 236846,
+        "sha256": "97cf2b6c41bc1cdf2591277c5c753f90f573e6ac8991fcc99d81233a014a8e55"
+      },
+      "src": "/marketing/screenshots/dayboard/dayboard-light-phone.webp",
+      "srcSet": "/marketing/screenshots/dayboard/dayboard-light-phone-640w.webp 640w, /marketing/screenshots/dayboard/dayboard-light-phone.webp 1170w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-light-phone-640w.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 54250,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/dayboard/dayboard-light-phone.webp",
+          "width": 1170,
+          "height": 2532,
+          "bytes": 158000,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "tcc-overview-dark-desktop",
+      "interface": "Ticket Command Center",
+      "directory": "/marketing/screenshots/ticket-command-center/",
+      "scenario": "tcc-overview",
+      "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/tcc-overview-dark-desktop.png",
+        "bytes": 262586,
+        "sha256": "e8d2188ce9650e9645580ec04fb61ec06e84f26b136d80cda0e0021904e535b9"
+      },
+      "src": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 33136,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 91864,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 156472,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "tcc-overview-dark-phone",
+      "interface": "Ticket Command Center",
+      "directory": "/marketing/screenshots/ticket-command-center/",
+      "scenario": "tcc-overview",
+      "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+      "theme": "dark",
+      "device": "phone",
+      "viewport": "phone 390×844",
+      "width": 1170,
+      "height": 2532,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/tcc-overview-dark-phone.png",
+        "bytes": 266466,
+        "sha256": "0f21245ecce5275f10bb1a5932eab32bc6c307aa4a22c995ff088faabe36abf8"
+      },
+      "src": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-phone.webp",
+      "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-phone-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-phone.webp 1170w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-phone-640w.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 59570,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-phone.webp",
+          "width": 1170,
+          "height": 2532,
+          "bytes": 167486,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "tcc-overview-dark-tablet",
+      "interface": "Ticket Command Center",
+      "directory": "/marketing/screenshots/ticket-command-center/",
+      "scenario": "tcc-overview",
+      "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+      "theme": "dark",
+      "device": "tablet",
+      "viewport": "tablet 834×1194",
+      "width": 1668,
+      "height": 2388,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/tcc-overview-dark-tablet.png",
+        "bytes": 516915,
+        "sha256": "3b450e6e5401caf404b265f4f68defbc25bfafb4077e73959af713100effc3f4"
+      },
+      "src": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet.webp",
+      "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet.webp 1668w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet-640w.webp",
+          "width": 640,
+          "height": 916,
+          "bytes": 60416,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet-1280w.webp",
+          "width": 1280,
+          "height": 1833,
+          "bytes": 155288,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-dark-tablet.webp",
+          "width": 1668,
+          "height": 2388,
+          "bytes": 299162,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "tcc-overview-light-desktop",
+      "interface": "Ticket Command Center",
+      "directory": "/marketing/screenshots/ticket-command-center/",
+      "scenario": "tcc-overview",
+      "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/tcc-overview-light-desktop.png",
+        "bytes": 264934,
+        "sha256": "a837e478f26c15ee17dbf1ca2b8207c535a0d26160d93eaf2e9c758527abe6b9"
+      },
+      "src": "/marketing/screenshots/ticket-command-center/tcc-overview-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-light-desktop-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-overview-light-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-light-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 32652,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 91246,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-light-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 162184,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "tcc-overview-light-phone",
+      "interface": "Ticket Command Center",
+      "directory": "/marketing/screenshots/ticket-command-center/",
+      "scenario": "tcc-overview",
+      "composition": "Active repair order: customer and vehicle, technician work, live timer, recommendations and approvals",
+      "theme": "light",
+      "device": "phone",
+      "viewport": "phone 390×844",
+      "width": 1170,
+      "height": 2532,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/tcc-overview-light-phone.png",
+        "bytes": 265880,
+        "sha256": "288080c6722d1d8b5783aaeceff889a278734838e5c5760fd2fbf1fdc3b09c9b"
+      },
+      "src": "/marketing/screenshots/ticket-command-center/tcc-overview-light-phone.webp",
+      "srcSet": "/marketing/screenshots/ticket-command-center/tcc-overview-light-phone-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-overview-light-phone.webp 1170w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-light-phone-640w.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 61480,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-overview-light-phone.webp",
+          "width": 1170,
+          "height": 2532,
+          "bytes": 182336,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "tcc-work-dark-desktop",
+      "interface": "Ticket Command Center",
+      "directory": "/marketing/screenshots/ticket-command-center/",
+      "scenario": "tcc-work",
+      "composition": "Work section: jobs, technician, timing",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/tcc-work-dark-desktop.png",
+        "bytes": 240937,
+        "sha256": "60d3851f818dd4bea44d670a0516fcb7c3b8f04bdb69f30761960589680387b2"
+      },
+      "src": "/marketing/screenshots/ticket-command-center/tcc-work-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/ticket-command-center/tcc-work-dark-desktop-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-work-dark-desktop-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-work-dark-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-work-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 29800,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-work-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 84324,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-work-dark-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 142892,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "tcc-work-light-desktop",
+      "interface": "Ticket Command Center",
+      "directory": "/marketing/screenshots/ticket-command-center/",
+      "scenario": "tcc-work",
+      "composition": "Work section: jobs, technician, timing",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/tcc-work-light-desktop.png",
+        "bytes": 243223,
+        "sha256": "6e7d8d333ad3840b572157ea524fd31b1db5457f229e7842e985c184cf7691e8"
+      },
+      "src": "/marketing/screenshots/ticket-command-center/tcc-work-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/ticket-command-center/tcc-work-light-desktop-640w.webp 640w, /marketing/screenshots/ticket-command-center/tcc-work-light-desktop-1280w.webp 1280w, /marketing/screenshots/ticket-command-center/tcc-work-light-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-work-light-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 30338,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-work-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 84044,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/ticket-command-center/tcc-work-light-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 149320,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "foh-dark-desktop",
+      "interface": "FOH Workboard",
+      "directory": "/marketing/screenshots/foh-workboard/",
+      "scenario": "foh",
+      "composition": "Waiting / With shop / Closeout lanes; advisor and custody on every card",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/foh-dark-desktop.png",
+        "bytes": 206082,
+        "sha256": "2cdeb007101807250bfbd88a8ae9c566306ff4b921e7b03fd7644da7f6f0d62d"
+      },
+      "src": "/marketing/screenshots/foh-workboard/foh-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/foh-workboard/foh-dark-desktop-640w.webp 640w, /marketing/screenshots/foh-workboard/foh-dark-desktop-1280w.webp 1280w, /marketing/screenshots/foh-workboard/foh-dark-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 25888,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 70602,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-dark-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 119356,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "foh-dark-phone",
+      "interface": "FOH Workboard",
+      "directory": "/marketing/screenshots/foh-workboard/",
+      "scenario": "foh",
+      "composition": "Waiting / With shop / Closeout lanes; advisor and custody on every card",
+      "theme": "dark",
+      "device": "phone",
+      "viewport": "phone 390×844",
+      "width": 1170,
+      "height": 2532,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/foh-dark-phone.png",
+        "bytes": 220699,
+        "sha256": "7617f952110daf9553480341f6382c13d188902142fac07ec3c4d49b7051ace0"
+      },
+      "src": "/marketing/screenshots/foh-workboard/foh-dark-phone.webp",
+      "srcSet": "/marketing/screenshots/foh-workboard/foh-dark-phone-640w.webp 640w, /marketing/screenshots/foh-workboard/foh-dark-phone.webp 1170w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-dark-phone-640w.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 48302,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-dark-phone.webp",
+          "width": 1170,
+          "height": 2532,
+          "bytes": 136114,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "foh-dark-tablet",
+      "interface": "FOH Workboard",
+      "directory": "/marketing/screenshots/foh-workboard/",
+      "scenario": "foh",
+      "composition": "Waiting / With shop / Closeout lanes; advisor and custody on every card",
+      "theme": "dark",
+      "device": "tablet",
+      "viewport": "tablet 834×1194",
+      "width": 1668,
+      "height": 2388,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/foh-dark-tablet.png",
+        "bytes": 360546,
+        "sha256": "739eefd872938e896526505a7877e8d9d2914febbd4419b144e611fe4dd7fb5f"
+      },
+      "src": "/marketing/screenshots/foh-workboard/foh-dark-tablet.webp",
+      "srcSet": "/marketing/screenshots/foh-workboard/foh-dark-tablet-640w.webp 640w, /marketing/screenshots/foh-workboard/foh-dark-tablet-1280w.webp 1280w, /marketing/screenshots/foh-workboard/foh-dark-tablet.webp 1668w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-dark-tablet-640w.webp",
+          "width": 640,
+          "height": 916,
+          "bytes": 41292,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-dark-tablet-1280w.webp",
+          "width": 1280,
+          "height": 1833,
+          "bytes": 108608,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-dark-tablet.webp",
+          "width": 1668,
+          "height": 2388,
+          "bytes": 213928,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "foh-light-desktop",
+      "interface": "FOH Workboard",
+      "directory": "/marketing/screenshots/foh-workboard/",
+      "scenario": "foh",
+      "composition": "Waiting / With shop / Closeout lanes; advisor and custody on every card",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "8983d1cdd",
+      "releasedSha": "8983d1cdd",
+      "basis": "captured from the released build",
+      "collection": "refreshed-8983d1cdd",
+      "sourcePng": {
+        "archivePath": "8983d1cdd/foh-light-desktop.png",
+        "bytes": 206090,
+        "sha256": "ebb3a666e362e584c025e5e0f3d5b13da665d3e6386274e1798d5a17350f9422"
+      },
+      "src": "/marketing/screenshots/foh-workboard/foh-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/foh-workboard/foh-light-desktop-640w.webp 640w, /marketing/screenshots/foh-workboard/foh-light-desktop-1280w.webp 1280w, /marketing/screenshots/foh-workboard/foh-light-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-light-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 25638,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 70000,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/foh-workboard/foh-light-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 124804,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "cta-dark-desktop",
+      "interface": "Create Ticket",
+      "directory": "/marketing/screenshots/create-ticket/",
+      "scenario": "cta",
+      "composition": "Complete intake on one page",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/cta-dark-desktop.png",
+        "bytes": 119185,
+        "sha256": "b0a25dec48f5b9467d3d565f8ba0408274db068233a2ed7642d51089fad4d367"
+      },
+      "src": "/marketing/screenshots/create-ticket/cta-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/create-ticket/cta-dark-desktop-640w.webp 640w, /marketing/screenshots/create-ticket/cta-dark-desktop-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-dark-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 14056,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 39822,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-dark-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 68598,
+          "format": "webp",
+          "role": "full"
+        }
+      ],
+      "design": "CT-A"
+    },
+    {
+      "id": "cta-dark-phone",
+      "interface": "Create Ticket",
+      "directory": "/marketing/screenshots/create-ticket/",
+      "scenario": "cta",
+      "composition": "Complete intake on one page",
+      "theme": "dark",
+      "device": "phone",
+      "viewport": "phone 390×844",
+      "width": 1170,
+      "height": 2532,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/cta-dark-phone.png",
+        "bytes": 212956,
+        "sha256": "e585a9159d4cc4f1b8026690cc8cd34146743360047175134aec248a056875a4"
+      },
+      "src": "/marketing/screenshots/create-ticket/cta-dark-phone.webp",
+      "srcSet": "/marketing/screenshots/create-ticket/cta-dark-phone-640w.webp 640w, /marketing/screenshots/create-ticket/cta-dark-phone.webp 1170w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-dark-phone-640w.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 44614,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-dark-phone.webp",
+          "width": 1170,
+          "height": 2532,
+          "bytes": 128550,
+          "format": "webp",
+          "role": "full"
+        }
+      ],
+      "design": "CT-A"
+    },
+    {
+      "id": "cta-dark-tablet",
+      "interface": "Create Ticket",
+      "directory": "/marketing/screenshots/create-ticket/",
+      "scenario": "cta",
+      "composition": "Complete intake on one page",
+      "theme": "dark",
+      "device": "tablet",
+      "viewport": "tablet 834×1194",
+      "width": 1668,
+      "height": 2388,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/cta-dark-tablet.png",
+        "bytes": 250706,
+        "sha256": "a1459eb7e0a5d3e98763640d10df35d27cf6b701a71ef8de49f3531e74b62bc2"
+      },
+      "src": "/marketing/screenshots/create-ticket/cta-dark-tablet.webp",
+      "srcSet": "/marketing/screenshots/create-ticket/cta-dark-tablet-640w.webp 640w, /marketing/screenshots/create-ticket/cta-dark-tablet-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-dark-tablet.webp 1668w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-dark-tablet-640w.webp",
+          "width": 640,
+          "height": 916,
+          "bytes": 28340,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-dark-tablet-1280w.webp",
+          "width": 1280,
+          "height": 1833,
+          "bytes": 72528,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-dark-tablet.webp",
+          "width": 1668,
+          "height": 2388,
+          "bytes": 143814,
+          "format": "webp",
+          "role": "full"
+        }
+      ],
+      "design": "CT-A"
+    },
+    {
+      "id": "cta-discovery-dark-desktop",
+      "interface": "Create Ticket",
+      "directory": "/marketing/screenshots/create-ticket/",
+      "scenario": "cta-discovery",
+      "composition": "Existing-customer discovery while typing",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/cta-discovery-dark-desktop.png",
+        "bytes": 136769,
+        "sha256": "8e69983e3539e721b3185c0613437f1cc132db33e86900d07ecff56cfb84bb7f"
+      },
+      "src": "/marketing/screenshots/create-ticket/cta-discovery-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/create-ticket/cta-discovery-dark-desktop-640w.webp 640w, /marketing/screenshots/create-ticket/cta-discovery-dark-desktop-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-discovery-dark-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-discovery-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 16382,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-discovery-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 46448,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-discovery-dark-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 80262,
+          "format": "webp",
+          "role": "full"
+        }
+      ],
+      "design": "CT-A"
+    },
+    {
+      "id": "cta-discovery-light-desktop",
+      "interface": "Create Ticket",
+      "directory": "/marketing/screenshots/create-ticket/",
+      "scenario": "cta-discovery",
+      "composition": "Existing-customer discovery while typing",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/cta-discovery-light-desktop.png",
+        "bytes": 137925,
+        "sha256": "b32d87a728f868607c7984f49b361b5c5dcfb338dea041a960cf80fef4f33b8b"
+      },
+      "src": "/marketing/screenshots/create-ticket/cta-discovery-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/create-ticket/cta-discovery-light-desktop-640w.webp 640w, /marketing/screenshots/create-ticket/cta-discovery-light-desktop-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-discovery-light-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-discovery-light-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 16458,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-discovery-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 47152,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-discovery-light-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 84766,
+          "format": "webp",
+          "role": "full"
+        }
+      ],
+      "design": "CT-A"
+    },
+    {
+      "id": "cta-light-desktop",
+      "interface": "Create Ticket",
+      "directory": "/marketing/screenshots/create-ticket/",
+      "scenario": "cta",
+      "composition": "Complete intake on one page",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/cta-light-desktop.png",
+        "bytes": 120032,
+        "sha256": "b6cc41cfcba1e777751a924f39fc7240ec06f678e032d8fcde6b7405c734ad60"
+      },
+      "src": "/marketing/screenshots/create-ticket/cta-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/create-ticket/cta-light-desktop-640w.webp 640w, /marketing/screenshots/create-ticket/cta-light-desktop-1280w.webp 1280w, /marketing/screenshots/create-ticket/cta-light-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-light-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 14228,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 41070,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/create-ticket/cta-light-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 73842,
+          "format": "webp",
+          "role": "full"
+        }
+      ],
+      "design": "CT-A"
+    },
+    {
+      "id": "birdseye-dark-desktop",
+      "interface": "Birdseye",
+      "directory": "/marketing/screenshots/birdseye/",
+      "scenario": "birdseye",
+      "composition": "Shop floor geometry: bays, parking, vehicle status",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/birdseye-dark-desktop.png",
+        "bytes": 176281,
+        "sha256": "f5d8bac5ddb77a997810a5c5445644a5dce5b5eb09380051f97792c6feda801b"
+      },
+      "src": "/marketing/screenshots/birdseye/birdseye-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/birdseye/birdseye-dark-desktop-640w.webp 640w, /marketing/screenshots/birdseye/birdseye-dark-desktop-1280w.webp 1280w, /marketing/screenshots/birdseye/birdseye-dark-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 14338,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 46156,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-dark-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 100604,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "birdseye-dark-tablet",
+      "interface": "Birdseye",
+      "directory": "/marketing/screenshots/birdseye/",
+      "scenario": "birdseye",
+      "composition": "Shop floor geometry: bays, parking, vehicle status",
+      "theme": "dark",
+      "device": "tablet",
+      "viewport": "tablet 834×1194",
+      "width": 1668,
+      "height": 2388,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/birdseye-dark-tablet.png",
+        "bytes": 315075,
+        "sha256": "952cc98ddabd4763fefb785864f7c6e6e3749984368bbdb2da3d516a04c55843"
+      },
+      "src": "/marketing/screenshots/birdseye/birdseye-dark-tablet.webp",
+      "srcSet": "/marketing/screenshots/birdseye/birdseye-dark-tablet-640w.webp 640w, /marketing/screenshots/birdseye/birdseye-dark-tablet-1280w.webp 1280w, /marketing/screenshots/birdseye/birdseye-dark-tablet.webp 1668w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-dark-tablet-640w.webp",
+          "width": 640,
+          "height": 916,
+          "bytes": 27392,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-dark-tablet-1280w.webp",
+          "width": 1280,
+          "height": 1833,
+          "bytes": 91692,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-dark-tablet.webp",
+          "width": 1668,
+          "height": 2388,
+          "bytes": 247552,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "birdseye-light-desktop",
+      "interface": "Birdseye",
+      "directory": "/marketing/screenshots/birdseye/",
+      "scenario": "birdseye",
+      "composition": "Shop floor geometry: bays, parking, vehicle status",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "desktop 1440×900",
+      "width": 1440,
+      "height": 900,
+      "sourceSha": "6f8127ded8b81937ffedba57c83104909381b6eb",
+      "releasedSha": "8983d1cdd",
+      "basis": "unchanged at 8983d1cdd (pixel comparison ≤ 0.09 %)",
+      "collection": "original-6f8127ded",
+      "sourcePng": {
+        "archivePath": "6f8127ded/birdseye-light-desktop.png",
+        "bytes": 175052,
+        "sha256": "40b0aeb3a2ec9a3f415175e5e200a1feeb06fc13a15792934223b85741ffc4c1"
+      },
+      "src": "/marketing/screenshots/birdseye/birdseye-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/birdseye/birdseye-light-desktop-640w.webp 640w, /marketing/screenshots/birdseye/birdseye-light-desktop-1280w.webp 1280w, /marketing/screenshots/birdseye/birdseye-light-desktop.webp 1440w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-light-desktop-640w.webp",
+          "width": 640,
+          "height": 400,
+          "bytes": 17392,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 53206,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/birdseye/birdseye-light-desktop.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 104072,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-detail-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Detail: focused generation and children with vehicles and households",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2636,
+      "height": 1498,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-detail-dark-desktop.png",
+        "bytes": 286400,
+        "sha256": "fac980537351d1d6d8b263c50e5bc7097f3ec4346bafd2cdc34be67ef08fa783"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop.webp 2636w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 364,
+          "bytes": 12740,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 727,
+          "bytes": 39214,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1091,
+          "bytes": 75468,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-detail-dark-desktop.webp",
+          "width": 2636,
+          "height": 1498,
+          "bytes": 184778,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-detail-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Detail: focused generation and children with vehicles and households",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2636,
+      "height": 1498,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-detail-light-desktop.png",
+        "bytes": 286029,
+        "sha256": "d4800b6ad90ef13321a0dbcd0cf3c9974ebb75d4e285ea2edc46a9dab526dd66"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop.webp 2636w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-640w.webp",
+          "width": 640,
+          "height": 364,
+          "bytes": 14994,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 727,
+          "bytes": 48934,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1091,
+          "bytes": 90762,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-detail-light-desktop.webp",
+          "width": 2636,
+          "height": 1498,
+          "bytes": 201566,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-inspector-person-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Interactive: selected family member with recorded relationships, accounts and vehicles",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2356,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-inspector-person-dark-desktop.png",
+        "bytes": 557614,
+        "sha256": "11197113f609942fa4d055bc65d5e69ca176fab4a4f38ed8ced60c1198f691c7"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 558,
+          "bytes": 23574,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 1115,
+          "bytes": 73234,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1673,
+          "bytes": 141754,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-dark-desktop.webp",
+          "width": 2704,
+          "height": 2356,
+          "bytes": 325012,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-inspector-person-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Interactive: selected family member with recorded relationships, accounts and vehicles",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2356,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-inspector-person-light-desktop.png",
+        "bytes": 555607,
+        "sha256": "be40ea06e8ff9bc7be7d9b20810fdce635bbbd830bdc42e2b9b3f34370862df9"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-640w.webp",
+          "width": 640,
+          "height": 558,
+          "bytes": 27686,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 1115,
+          "bytes": 83892,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1673,
+          "bytes": 160964,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-person-light-desktop.webp",
+          "width": 2704,
+          "height": 2356,
+          "bytes": 362988,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-inspector-vehicle-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Interactive: selected vehicle with recorded owner and service history",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2104,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-inspector-vehicle-dark-desktop.png",
+        "bytes": 539436,
+        "sha256": "e5e40eeb47a710227961b952e667cd4bf847c854dc8845d24f2fbd34df3b70bb"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 498,
+          "bytes": 24106,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 996,
+          "bytes": 72948,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1494,
+          "bytes": 141278,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-dark-desktop.webp",
+          "width": 2704,
+          "height": 2104,
+          "bytes": 317272,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-inspector-vehicle-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Interactive: selected vehicle with recorded owner and service history",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2104,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-inspector-vehicle-light-desktop.png",
+        "bytes": 539971,
+        "sha256": "7e66b1a3176a7ab1d5463588d1cc5654280c9c7b2992bcec19b854ab234c900e"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-640w.webp",
+          "width": 640,
+          "height": 498,
+          "bytes": 27874,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 996,
+          "bytes": 81222,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1494,
+          "bytes": 155904,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-inspector-vehicle-light-desktop.webp",
+          "width": 2704,
+          "height": 2104,
+          "bytes": 343966,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-overview-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Tree overview: three generations, partners, households, vehicles",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1824,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-overview-dark-desktop.png",
+        "bytes": 355865,
+        "sha256": "ac210f6c527b627004205c16a843ddb64d2940c307cba645a69f9473c365e07a"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 432,
+          "bytes": 15724,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 863,
+          "bytes": 47942,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1295,
+          "bytes": 95044,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-desktop.webp",
+          "width": 2704,
+          "height": 1824,
+          "bytes": 219776,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-overview-dark-phone",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Phone: the stacked Legacy layout, generations as sections",
+      "theme": "dark",
+      "device": "phone",
+      "viewport": "390×844 @3x",
+      "width": 1170,
+      "height": 2532,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-overview-dark-phone.png",
+        "bytes": 224612,
+        "sha256": "00230c15c48537258744bf2792442a090cd6dfdc6c53abece2d575bf36a23125"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-phone.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-phone-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-phone.webp 1170w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-phone-640w.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 46024,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-phone.webp",
+          "width": 1170,
+          "height": 2532,
+          "bytes": 132174,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-overview-dark-tablet",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Tree on tablet: three generations around the focused customer (canvas, readable zoom)",
+      "theme": "dark",
+      "device": "tablet",
+      "viewport": "834×1194 @2x",
+      "width": 1504,
+      "height": 1496,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-overview-dark-tablet.png",
+        "bytes": 177046,
+        "sha256": "9fcdb6262bc364658fa1381ee4752df775e8b63905b3419d155340a64092a052"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet.webp 1504w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet-640w.webp",
+          "width": 640,
+          "height": 637,
+          "bytes": 18756,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet-1280w.webp",
+          "width": 1280,
+          "height": 1273,
+          "bytes": 54224,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-dark-tablet.webp",
+          "width": 1504,
+          "height": 1496,
+          "bytes": 117008,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-family-overview-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Robert Castellano",
+      "composition": "Tree overview: three generations, partners, households, vehicles",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1824,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-family-overview-light-desktop.png",
+        "bytes": 356125,
+        "sha256": "85209fc4bf49fa044c35398c8bdebc807dd9090d2924ab2e2535966413dc7331"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-640w.webp",
+          "width": 640,
+          "height": 432,
+          "bytes": 19448,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 863,
+          "bytes": 59428,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1295,
+          "bytes": 109864,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-family-overview-light-desktop.webp",
+          "width": 2704,
+          "height": 1824,
+          "bytes": 238152,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-groups-detail-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Northgate Property Services LLC",
+      "composition": "Detail: the two fleet groups and their drivers with vehicles",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2636,
+      "height": 1686,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-groups-detail-dark-desktop.png",
+        "bytes": 281330,
+        "sha256": "8b731d1017dc2eb8bf7b23a960012fee7d302756672f8a622e9160a5925a97b6"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop.webp 2636w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 409,
+          "bytes": 13362,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 819,
+          "bytes": 42916,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1228,
+          "bytes": 81736,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-dark-desktop.webp",
+          "width": 2636,
+          "height": 1686,
+          "bytes": 208056,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-groups-detail-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Northgate Property Services LLC",
+      "composition": "Detail: the two fleet groups and their drivers with vehicles",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2636,
+      "height": 1686,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-groups-detail-light-desktop.png",
+        "bytes": 281782,
+        "sha256": "5713daeb791d8993321d28af82d3ab4da2527c267320047013acf91c8f02fc9a"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop.webp 2636w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-640w.webp",
+          "width": 640,
+          "height": 409,
+          "bytes": 15230,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 819,
+          "bytes": 53806,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1228,
+          "bytes": 98548,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-detail-light-desktop.webp",
+          "width": 2636,
+          "height": 1686,
+          "bytes": 217624,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-groups-inspector-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Northgate Property Services LLC",
+      "composition": "Interactive: selected fleet group with its members",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2356,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-groups-inspector-dark-desktop.png",
+        "bytes": 595557,
+        "sha256": "fac444dc28ed1d098e3d0ba432d7c14ad105a1d487c974b89b8b397153174af6"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 558,
+          "bytes": 24530,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 1115,
+          "bytes": 76810,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1673,
+          "bytes": 152182,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-dark-desktop.webp",
+          "width": 2704,
+          "height": 2356,
+          "bytes": 353682,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-groups-inspector-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Northgate Property Services LLC",
+      "composition": "Interactive: selected fleet group with its members",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2356,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-groups-inspector-light-desktop.png",
+        "bytes": 603315,
+        "sha256": "9498b9c26bb771a0f0a951a68bb569ba1464691fb96f3fad18dd3c8edc389716"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-640w.webp",
+          "width": 640,
+          "height": 558,
+          "bytes": 29430,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 1115,
+          "bytes": 89818,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1673,
+          "bytes": 173076,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-inspector-light-desktop.webp",
+          "width": 2704,
+          "height": 2356,
+          "bytes": 391192,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-groups-overview-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Northgate Property Services LLC",
+      "composition": "Tree overview: two fleet groups, 21 employees and drivers, unassigned vehicles, membership of a shared co-op fleet account",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2100,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-groups-overview-dark-desktop.png",
+        "bytes": 402763,
+        "sha256": "1937b50fc81a95dadccffa2384d314429de651436977e0606e897990e65e6239"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 497,
+          "bytes": 16236,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 994,
+          "bytes": 50830,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1491,
+          "bytes": 105320,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-dark-desktop.webp",
+          "width": 2704,
+          "height": 2100,
+          "bytes": 251326,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-groups-overview-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Northgate Property Services LLC",
+      "composition": "Tree overview: two fleet groups, 21 employees and drivers, unassigned vehicles, membership of a shared co-op fleet account",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2100,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-groups-overview-light-desktop.png",
+        "bytes": 406427,
+        "sha256": "ccd6a5221ea56c03b8e6a080b42dd6a4cf58701c653fa1421f00549d18d7c7a4"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-640w.webp",
+          "width": 640,
+          "height": 497,
+          "bytes": 20742,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 994,
+          "bytes": 63874,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1491,
+          "bytes": 122234,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-groups-overview-light-desktop.webp",
+          "width": 2704,
+          "height": 2100,
+          "bytes": 277026,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-hale-inspector-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Hale Logistics Inc.",
+      "composition": "Interactive: selected fleet operator with the vehicles he shares with drivers",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2100,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-hale-inspector-dark-desktop.png",
+        "bytes": 586200,
+        "sha256": "be0b54b6484eb286437d02c5cf3f478db67698911200bd09036ee18c54dad624"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 497,
+          "bytes": 26080,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 994,
+          "bytes": 78258,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1491,
+          "bytes": 154624,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-dark-desktop.webp",
+          "width": 2704,
+          "height": 2100,
+          "bytes": 349758,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-hale-inspector-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Hale Logistics Inc.",
+      "composition": "Interactive: selected fleet operator with the vehicles he shares with drivers",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2100,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-hale-inspector-light-desktop.png",
+        "bytes": 588707,
+        "sha256": "963d051e45e61ad7293337381d3a334ef8b624ab77862e21f4ab59aa532ebb26"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-640w.webp",
+          "width": 640,
+          "height": 497,
+          "bytes": 29478,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 994,
+          "bytes": 88862,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1491,
+          "bytes": 172362,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-inspector-light-desktop.webp",
+          "width": 2704,
+          "height": 2100,
+          "bytes": 385690,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-hale-overview-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Hale Logistics Inc.",
+      "composition": "Tree overview: business contact and fleet operator, drivers, shared work vehicles",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2100,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-hale-overview-dark-desktop.png",
+        "bytes": 380042,
+        "sha256": "11342873a00f64ee2ac4e31c6108eb38b631d5ace9892cf73f6d14e58eab352d"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 497,
+          "bytes": 16748,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 994,
+          "bytes": 51988,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1491,
+          "bytes": 104148,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-dark-desktop.webp",
+          "width": 2704,
+          "height": 2100,
+          "bytes": 244006,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-fleet-hale-overview-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Hale Logistics Inc.",
+      "composition": "Tree overview: business contact and fleet operator, drivers, shared work vehicles",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2100,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-fleet-hale-overview-light-desktop.png",
+        "bytes": 383708,
+        "sha256": "7e9caeaefe4adec6b105127befd73d49f7c6b9d77c03ae183d4e0e5334b80ab6"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-640w.webp",
+          "width": 640,
+          "height": 497,
+          "bytes": 20926,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 994,
+          "bytes": 64124,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1491,
+          "bytes": 123372,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-fleet-hale-overview-light-desktop.webp",
+          "width": 2704,
+          "height": 2100,
+          "bytes": 274424,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-detail-drivers-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Detail: employees with their assigned work vehicles",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2636,
+      "height": 1686,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-detail-drivers-dark-desktop.png",
+        "bytes": 332163,
+        "sha256": "bab02962b8d061ed7b85d824c5f6868dfa613ae474954ce76ef1059bc0cac146"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop.webp 2636w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 409,
+          "bytes": 17272,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 819,
+          "bytes": 52878,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1228,
+          "bytes": 99996,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-dark-desktop.webp",
+          "width": 2636,
+          "height": 1686,
+          "bytes": 241624,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-detail-drivers-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Detail: employees with their assigned work vehicles",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2636,
+      "height": 1686,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-detail-drivers-light-desktop.png",
+        "bytes": 331770,
+        "sha256": "38648b42b411469230a81b4495bece5d181ebec13e30068e98a1fba4307fe1c8"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop.webp 2636w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-640w.webp",
+          "width": 640,
+          "height": 409,
+          "bytes": 18860,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 819,
+          "bytes": 63964,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1228,
+          "bytes": 116106,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-drivers-light-desktop.webp",
+          "width": 2636,
+          "height": 1686,
+          "bytes": 254200,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-detail-unassigned-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Detail: last driver rows and the unassigned business vehicles",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2636,
+      "height": 1686,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-detail-unassigned-dark-desktop.png",
+        "bytes": 322205,
+        "sha256": "a6fded83489f2115815d1896fb6fc55ee374d4887c993de747706b0aed970a06"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop.webp 2636w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 409,
+          "bytes": 16120,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 819,
+          "bytes": 48826,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1228,
+          "bytes": 96902,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-dark-desktop.webp",
+          "width": 2636,
+          "height": 1686,
+          "bytes": 235574,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-detail-unassigned-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Detail: last driver rows and the unassigned business vehicles",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2636,
+      "height": 1686,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-detail-unassigned-light-desktop.png",
+        "bytes": 324315,
+        "sha256": "da754f437c73b8b835d3ef0980d1fa7c885799931c887eebb39ec912e7ec95dc"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop.webp 2636w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-640w.webp",
+          "width": 640,
+          "height": 409,
+          "bytes": 17686,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 819,
+          "bytes": 61312,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1228,
+          "bytes": 114310,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-detail-unassigned-light-desktop.webp",
+          "width": 2636,
+          "height": 1686,
+          "bytes": 261536,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-inspector-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Interactive: selected employee with two assigned vehicles",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2140,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-inspector-dark-desktop.png",
+        "bytes": 623039,
+        "sha256": "d516a880152f0e1619cb3e6a17510218cdc0e8b5000b5d0040606bee19be724c"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 507,
+          "bytes": 25312,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 1013,
+          "bytes": 83774,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1520,
+          "bytes": 165504,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-dark-desktop.webp",
+          "width": 2704,
+          "height": 2140,
+          "bytes": 386066,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-inspector-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Interactive: selected employee with two assigned vehicles",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2140,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-inspector-light-desktop.png",
+        "bytes": 623549,
+        "sha256": "3c912155ef99a7fef106c4fb9fa07cb78ab6aab868ca6e86a25b987b4819552e"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-640w.webp",
+          "width": 640,
+          "height": 507,
+          "bytes": 29918,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 1013,
+          "bytes": 93466,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1520,
+          "bytes": 179520,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-inspector-light-desktop.webp",
+          "width": 2704,
+          "height": 2140,
+          "bytes": 421350,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-overview-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Readable overview at scale: 102 employees and drivers, 106 vehicles (sections collapse with \"Show all\")",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2100,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-overview-dark-desktop.png",
+        "bytes": 461476,
+        "sha256": "464fcc6bc35ad49dcfb527746610cff5002274c968c8f89c2d87945b661de08d"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 497,
+          "bytes": 19288,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 994,
+          "bytes": 62248,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1491,
+          "bytes": 125092,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-dark-desktop.webp",
+          "width": 2704,
+          "height": 2100,
+          "bytes": 303018,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-overview-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Readable overview at scale: 102 employees and drivers, 106 vehicles (sections collapse with \"Show all\")",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 2100,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-overview-light-desktop.png",
+        "bytes": 462612,
+        "sha256": "addad108eef4a68e28bbbbf33dcc1497891ac0549389392adda59fefb364e594"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-640w.webp",
+          "width": 640,
+          "height": 497,
+          "bytes": 23936,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 994,
+          "bytes": 74308,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1491,
+          "bytes": 143222,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-desktop.webp",
+          "width": 2704,
+          "height": 2100,
+          "bytes": 330496,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-overview-light-phone",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Phone: large business in the stacked layout (business card, employees and drivers)",
+      "theme": "light",
+      "device": "phone",
+      "viewport": "390×844 @3x",
+      "width": 1170,
+      "height": 2532,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-overview-light-phone.png",
+        "bytes": 274516,
+        "sha256": "a16b37d6bb7affbccd55f285c7100ac43677a76e42cc8b8ea0e512a87f689892"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-phone.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-phone-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-overview-light-phone.webp 1170w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-phone-640w.webp",
+          "width": 640,
+          "height": 1385,
+          "bytes": 64678,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-overview-light-phone.webp",
+          "width": 1170,
+          "height": 2532,
+          "bytes": 186300,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-search-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Navigation at scale: finding employees by name in a 102-person tree",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1600,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-search-dark-desktop.png",
+        "bytes": 300839,
+        "sha256": "b47e0bc9cca8fcadd472645fd415fc90b36e9aafdb96bbcf008c67031760e2aa"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 379,
+          "bytes": 18236,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 757,
+          "bytes": 52802,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1136,
+          "bytes": 103248,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-search-dark-desktop.webp",
+          "width": 2704,
+          "height": 1600,
+          "bytes": 231386,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-large-business-search-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Summit Regional Logistics & Field Services Inc.",
+      "composition": "Navigation at scale: finding employees by name in a 102-person tree",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1600,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-large-business-search-light-desktop.png",
+        "bytes": 299943,
+        "sha256": "ee24159c615c10d0ab5ef17bf54b52bcde759bb63989a024b8c14ec6c3ea5e61"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-640w.webp",
+          "width": 640,
+          "height": 379,
+          "bytes": 20710,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 757,
+          "bytes": 62006,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1136,
+          "bytes": 116398,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-large-business-search-light-desktop.webp",
+          "width": 2704,
+          "height": 1600,
+          "bytes": 244970,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-shared-inspector-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Metro Fleet Partners Inc.",
+      "composition": "Interactive: selected member business of the shared fleet account",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1240,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-shared-inspector-dark-desktop.png",
+        "bytes": 288967,
+        "sha256": "6270ccba81d97435904e54e5fb421e6c4dd642c5cf176ec340e2695f8d4981ac"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 293,
+          "bytes": 15622,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 587,
+          "bytes": 45156,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 880,
+          "bytes": 84818,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-dark-desktop.webp",
+          "width": 2704,
+          "height": 1240,
+          "bytes": 183342,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-shared-inspector-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Metro Fleet Partners Inc.",
+      "composition": "Interactive: selected member business of the shared fleet account",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1240,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-shared-inspector-light-desktop.png",
+        "bytes": 288214,
+        "sha256": "06111f5d5c93d87bd183b67c0e5a13fc739c61753e6b6a3ed154e895d5f9bb1e"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-640w.webp",
+          "width": 640,
+          "height": 293,
+          "bytes": 17304,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 587,
+          "bytes": 50192,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 880,
+          "bytes": 93206,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-inspector-light-desktop.webp",
+          "width": 2704,
+          "height": 1240,
+          "bytes": 201386,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-shared-overview-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Metro Fleet Partners Inc.",
+      "composition": "Tree overview: the shared fleet co-op administrator and its member business",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1240,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-shared-overview-dark-desktop.png",
+        "bytes": 194253,
+        "sha256": "524e377daf8acfc575a0d368f740217b71b5bae864ee80883577f32e51b7d7a1"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 293,
+          "bytes": 11136,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 587,
+          "bytes": 31620,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 880,
+          "bytes": 60870,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-overview-dark-desktop.webp",
+          "width": 2704,
+          "height": 1240,
+          "bytes": 134768,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-shared-overview-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Metro Fleet Partners Inc.",
+      "composition": "Tree overview: the shared fleet co-op administrator and its member business",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1240,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-shared-overview-light-desktop.png",
+        "bytes": 194488,
+        "sha256": "e2bbbba9d9c65d3c6abfa8c2a6af43dd5c2ac7a55b7bd1de1c885fc84635f77c"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-640w.webp",
+          "width": 640,
+          "height": 293,
+          "bytes": 13572,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 587,
+          "bytes": 38430,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 880,
+          "bytes": 69776,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-shared-overview-light-desktop.webp",
+          "width": 2704,
+          "height": 1240,
+          "bytes": 146960,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-small-business-inspector-employee-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Riverside Plumbing LLC",
+      "composition": "Interactive: selected employee with driver assignments",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1516,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-small-business-inspector-employee-dark-desktop.png",
+        "bytes": 421670,
+        "sha256": "bbb180e6683321ce0f5003010da1633a7883685b3f6c4b61500a0ac1633a636d"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 359,
+          "bytes": 22084,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 718,
+          "bytes": 63964,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1076,
+          "bytes": 122426,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-dark-desktop.webp",
+          "width": 2704,
+          "height": 1516,
+          "bytes": 268612,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-small-business-inspector-employee-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Riverside Plumbing LLC",
+      "composition": "Interactive: selected employee with driver assignments",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1516,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-small-business-inspector-employee-light-desktop.png",
+        "bytes": 420430,
+        "sha256": "4909f2d50e6e2afe8ae53aacc476e944de353742a7e64363ad2e712b0a663e3d"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-640w.webp",
+          "width": 640,
+          "height": 359,
+          "bytes": 25244,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 718,
+          "bytes": 71678,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1076,
+          "bytes": 133938,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-employee-light-desktop.webp",
+          "width": 2704,
+          "height": 1516,
+          "bytes": 294850,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-small-business-inspector-vehicle-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Riverside Plumbing LLC",
+      "composition": "Interactive: selected unassigned business vehicle",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1656,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-small-business-inspector-vehicle-dark-desktop.png",
+        "bytes": 442559,
+        "sha256": "8ace0e97f254bac146a088ef8ae5999690753e90f0f9d06567c1f28aa7715d73"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 392,
+          "bytes": 23296,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 784,
+          "bytes": 67752,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1176,
+          "bytes": 128216,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-dark-desktop.webp",
+          "width": 2704,
+          "height": 1656,
+          "bytes": 282110,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-small-business-inspector-vehicle-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Riverside Plumbing LLC",
+      "composition": "Interactive: selected unassigned business vehicle",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1656,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-small-business-inspector-vehicle-light-desktop.png",
+        "bytes": 442130,
+        "sha256": "69536668f6c66a942df58cfebcd2c2d70c2ced54d71fc2d74988b185085fa086"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-640w.webp",
+          "width": 640,
+          "height": 392,
+          "bytes": 26368,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 784,
+          "bytes": 74724,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1176,
+          "bytes": 141174,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-inspector-vehicle-light-desktop.webp",
+          "width": 2704,
+          "height": 1656,
+          "bytes": 308024,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-small-business-overview-dark-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Riverside Plumbing LLC",
+      "composition": "Tree overview: business, employees, assigned work vehicles, unassigned vehicle",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1496,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-small-business-overview-dark-desktop.png",
+        "bytes": 276046,
+        "sha256": "98f1d291d397e09f426aa6e4a30ec8a89f96debdc62e5288fb53aa55538db211"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-640w.webp",
+          "width": 640,
+          "height": 354,
+          "bytes": 15106,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-1280w.webp",
+          "width": 1280,
+          "height": 708,
+          "bytes": 44766,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1062,
+          "bytes": 86314,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-dark-desktop.webp",
+          "width": 2704,
+          "height": 1496,
+          "bytes": 195014,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-small-business-overview-light-desktop",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Riverside Plumbing LLC",
+      "composition": "Tree overview: business, employees, assigned work vehicles, unassigned vehicle",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": "1920×1080 @2x",
+      "width": 2704,
+      "height": 1496,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-small-business-overview-light-desktop.png",
+        "bytes": 276379,
+        "sha256": "c32e7f2a6e5bf67317138b2fbe163ca1479ebb1dffe8bf1c54a0b5a18650c057"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-1920w.webp 1920w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop.webp 2704w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-640w.webp",
+          "width": 640,
+          "height": 354,
+          "bytes": 18044,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-1280w.webp",
+          "width": 1280,
+          "height": 708,
+          "bytes": 53588,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop-1920w.webp",
+          "width": 1920,
+          "height": 1062,
+          "bytes": 99340,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-desktop.webp",
+          "width": 2704,
+          "height": 1496,
+          "bytes": 209652,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    },
+    {
+      "id": "legacy-small-business-overview-light-tablet",
+      "interface": "Customer Legacy",
+      "directory": "/marketing/screenshots/customer-legacy/",
+      "scenario": "Riverside Plumbing LLC",
+      "composition": "Tree on tablet: business, employees with work vehicles, unassigned vehicle (canvas)",
+      "theme": "light",
+      "device": "tablet",
+      "viewport": "834×1194 @2x",
+      "width": 1504,
+      "height": 962,
+      "sourceSha": "4089f9fad",
+      "releasedSha": "8983d1cdd",
+      "basis": "UI unchanged through 8983d1cdd (pixel comparison of the main Legacy set ≤ 0.96 %)",
+      "collection": "legacy-supplemental",
+      "sourcePng": {
+        "archivePath": "6f8127ded/legacy-supplemental/legacy-small-business-overview-light-tablet.png",
+        "bytes": 148989,
+        "sha256": "b5dfc5b39d8be7534ada302974eb462cc9fb7a9d408d486916931592996f5c65"
+      },
+      "src": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet.webp",
+      "srcSet": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet-640w.webp 640w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet-1280w.webp 1280w, /marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet.webp 1504w",
+      "variants": [
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet-640w.webp",
+          "width": 640,
+          "height": 409,
+          "bytes": 19306,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet-1280w.webp",
+          "width": 1280,
+          "height": 819,
+          "bytes": 52580,
+          "format": "webp",
+          "role": "responsive"
+        },
+        {
+          "path": "/marketing/screenshots/customer-legacy/legacy-small-business-overview-light-tablet.webp",
+          "width": 1504,
+          "height": 962,
+          "bytes": 99796,
+          "format": "webp",
+          "role": "full"
+        }
+      ]
+    }
+  ]
+}

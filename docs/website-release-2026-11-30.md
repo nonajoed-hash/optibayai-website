@@ -1,0 +1,3 @@
+# Website release scope — 2026-11-30
+
+Founder approved release after removing approximated UI simulations. Real product screenshots remain, with enlargement and actual Customer Legacy screenshot scenario selection. No simulated application controls are rendered. Existing visual identity, legal disclosure, beta pricing, production form configuration and preview isolation are preserved. SMS readiness is subject to separate Twilio verification and testing. No application production changes. Remaining app redesigns and interactive demos deferred. Build and deployment status must be checked before release; production visual and form smoke tests remain necessary.
