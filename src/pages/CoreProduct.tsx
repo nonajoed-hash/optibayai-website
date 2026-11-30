@@ -1,11 +1,12 @@
-import { useState } from "react";
 import { Link, useParams, Navigate } from "react-router-dom";
-import { ArrowRight, CalendarDays, Grid3x3, ClipboardList, Repeat2, Clock, BarChart3, MessageSquare, ChevronRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CalendarDays, Grid3x3, ClipboardList, Repeat2, Clock, BarChart3, MessageSquare, ChevronRight, Users } from "lucide-react";
 import { Layout } from "@/components/Layout";
 import { SEO } from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { coreTopics } from "@/content/coreTopics";
-const icons = { CalendarDays, Grid3x3, ClipboardList, Repeat2, Clock, BarChart3, MessageSquare };
+import { ProductCapture, CaptureSwitch } from "@/components/ProductCapture";
+import { DayboardDemo, BirdseyeDemo, CommandDemo, FohDemo, IntakeDemo, LegacyDemo } from "@/components/MarketingDemos";
+const icons = { CalendarDays, Grid3x3, ClipboardList, Repeat2, Clock, BarChart3, MessageSquare, Users };
 const wrap = "container mx-auto px-4 sm:px-6 lg:px-8";
 const panel = "rounded-xl border border-primary/25 bg-card/65 backdrop-blur-sm p-6";
 export function CoreOverview() {
@@ -16,31 +17,21 @@ export function CoreOverview() {
       <div className={panel+" mt-10"}><h2 className="text-2xl font-bold mb-3">The people behind every repair</h2><p className="text-muted-foreground mb-5">Core also connects shop work with the professional Passport, Connect and Learning Center ecosystem.</p><Button asChild variant="outline"><Link to="/#professionals">Explore the professional ecosystem</Link></Button></div>
     </div></section></Layout>;
 }
-function WorkflowExample({topic}: {topic: typeof coreTopics[number]}) {
-  const [selected,setSelected] = useState(0);
-  const active=topic.flow[selected];
-  return <div className={panel+" shadow-[var(--glow-soft)]"}>
-    <p className="text-xs tracking-widest uppercase text-accent mb-2">Illustrative workflow</p>
-    <h2 className="text-2xl font-bold mb-2">See how it fits together.</h2>
-    <p className="text-sm text-muted-foreground mb-6">Select a step to explore a conceptual workflow. This is not a live application screen.</p>
-    <div className="grid sm:grid-cols-2 gap-3 mb-6" aria-label="Workflow steps">{topic.flow.map(([label],i)=><button key={label} type="button" aria-pressed={selected===i} onClick={()=>setSelected(i)} className={"text-left p-4 rounded-lg border transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent "+(selected===i?"border-accent bg-accent/10":"border-primary/20 bg-background/40 hover:border-primary/60")}><span className="text-xs text-accent block mb-1">STEP {i+1}</span><span className="font-medium">{label}</span></button>)}</div>
-    <div aria-live="polite" className="border-l-2 border-accent pl-4 py-2 min-h-24"><h3 className="font-semibold text-lg mb-2">{active[0]}</h3><p className="text-muted-foreground">{active[1]}</p></div>
-  </div>;
+type Topic=typeof coreTopics[number];
+function Headline({topic}:{topic:Topic}){return <div className="max-w-4xl"><p className="text-sm uppercase tracking-[.18em] text-accent mb-4">{topic.eyebrow}</p><h1 className="text-4xl sm:text-6xl font-bold tracking-tight mb-5"><span className="bg-gradient-to-r from-primary via-accent to-foreground bg-clip-text text-transparent">{topic.headline}</span></h1><p className="text-lg sm:text-xl text-muted-foreground max-w-3xl">{topic.intro}</p></div>}
+function FeatureList({topic}:{topic:Topic}){return <div className="space-y-5">{topic.features.map(([title,desc])=><div key={title} className="border-l-2 border-accent/50 pl-5"><h3 className="text-lg font-semibold mb-1">{title}</h3><p className="text-muted-foreground">{desc}</p></div>)}</div>}
+function Experience({topic}:{topic:Topic}){
+ switch(topic.slug){
+ case "scheduling":return <div className="space-y-12"><Headline topic={topic}/><ProductCapture id="dayboard-dark-desktop" eager/><DayboardDemo/><div className="grid md:grid-cols-2 gap-8 items-start"><h2 className="text-3xl font-bold">A plan built around real working time.</h2><FeatureList topic={topic}/></div></div>;
+ case "birdseye":return <div className="space-y-10"><div className="text-center mx-auto max-w-4xl"><Headline topic={topic}/></div><BirdseyeDemo/><div className="grid lg:grid-cols-[2fr_1fr] gap-8 items-center"><ProductCapture id="birdseye-dark-desktop"/><FeatureList topic={topic}/></div></div>;
+ case "ticket-command-center":return <div className="space-y-12"><div className="grid lg:grid-cols-[1fr_1.3fr] gap-8 items-center"><Headline topic={topic}/><CaptureSwitch choices={[{label:"Overview",id:"tcc-overview-dark-desktop"},{label:"Work",id:"tcc-work-dark-desktop"},{label:"Phone",id:"tcc-overview-dark-phone"}]}/></div><CommandDemo/><div className="max-w-3xl mx-auto"><FeatureList topic={topic}/></div></div>;
+ case "workflow":return <div className="space-y-12"><Headline topic={topic}/><div className="grid lg:grid-cols-[1fr_2fr] gap-8 items-center"><FeatureList topic={topic}/><ProductCapture id="foh-dark-desktop"/></div><FohDemo/></div>;
+ case "create-ticket":return <div className="space-y-12"><div className="grid lg:grid-cols-[1fr_1.4fr] gap-8 items-center"><Headline topic={topic}/><CaptureSwitch choices={[{label:"Intake",id:"cta-dark-desktop"},{label:"Customer discovery",id:"cta-discovery-dark-desktop"},{label:"Phone",id:"cta-dark-phone"}]}/></div><IntakeDemo/><FeatureList topic={topic}/></div>;
+ case "customer-legacy":return <div className="space-y-12"><Headline topic={topic}/><LegacyDemo/><div className="grid lg:grid-cols-2 gap-8 items-center"><ProductCapture id="legacy-family-inspector-vehicle-dark-desktop"/><FeatureList topic={topic}/></div></div>;
+ default:return <div className="space-y-10"><Headline topic={topic}/><div className="grid lg:grid-cols-2 gap-8"><FeatureList topic={topic}/><div className={panel}><h2 className="text-2xl font-bold mb-6">How it works</h2>{topic.flow.map(([title,desc],i)=><div key={title} className="flex gap-4 pb-6"><span className="rounded-full bg-primary/15 border border-primary/30 w-9 h-9 flex items-center justify-center shrink-0 text-accent">{i+1}</span><div><h3 className="font-semibold">{title}</h3><p className="text-muted-foreground">{desc}</p></div></div>)}</div></div></div>;
+ }
 }
-export default function CoreProduct() {
-  const { slug }=useParams();
-  const topic=coreTopics.find(item=>item.slug===slug);
-  if (!topic) return <Navigate to="/core" replace />;
-  const Icon=icons[topic.icon];
-  return <Layout><SEO title={topic.title+" | OptiBay Core"} description={topic.intro} path={"/core/"+topic.slug} />
-    <section className="py-12 sm:py-20"><div className={wrap}>
-      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-10"><Link to="/" className="hover:text-accent">Home</Link><ChevronRight className="h-4 w-4"/><Link to="/core" className="hover:text-accent">Core</Link><ChevronRight className="h-4 w-4"/><span aria-current="page" className="text-foreground">{topic.title}</span></nav>
-      <div className="grid lg:grid-cols-2 gap-10 items-center">
-        <div><div className="inline-flex rounded-xl border border-primary/30 bg-primary/10 p-4 mb-5"><Icon className="h-9 w-9 text-accent" aria-hidden="true"/></div><p className="uppercase tracking-widest text-xs sm:text-sm text-accent mb-3">{topic.eyebrow}</p><h1 className="text-4xl sm:text-5xl font-bold mb-5 bg-gradient-to-r from-primary via-accent to-foreground bg-clip-text text-transparent">{topic.headline}</h1><p className="text-lg text-muted-foreground mb-7">{topic.intro}</p><Button asChild><Link to="/beta">Apply for Beta <ArrowRight className="ml-2 h-4 w-4"/></Link></Button></div>
-        <WorkflowExample key={topic.slug} topic={topic}/>
-      </div>
-      <div className="mt-16"><h2 className="text-3xl font-bold mb-6">What Core brings to the shop</h2><div className="grid md:grid-cols-2 gap-5">{topic.features.map(([title,desc])=><article key={title} className={panel}><CheckCircle2 className="h-6 w-6 text-accent mb-3" aria-hidden="true"/><h3 className="font-semibold text-xl mb-2">{title}</h3><p className="text-muted-foreground">{desc}</p></article>)}</div></div>
-      <div className="mt-8 p-5 rounded-lg bg-primary/10 border border-primary/25"><p className="text-sm text-muted-foreground"><strong className="text-foreground">Availability and scope: </strong>{topic.note}</p></div>
-      <section className="mt-16"><h2 className="text-2xl font-bold mb-5">Explore more of Core</h2><div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">{coreTopics.filter(t=>t.slug!==topic.slug).map(t=><Link key={t.slug} to={"/core/"+t.slug} className="flex items-center justify-between rounded-lg border border-primary/20 bg-card/60 p-4 hover:border-accent/50">{t.title}<ArrowRight className="h-4 w-4 shrink-0 text-accent ml-2"/></Link>)}</div><Link to="/core" className="inline-block mt-6 text-accent hover:underline">← Back to Core overview</Link></section>
-    </div></section></Layout>;
+export default function CoreProduct(){
+ const {slug}=useParams();const topic=coreTopics.find(t=>t.slug===slug);if(!topic)return <Navigate to="/core" replace/>;
+ return <Layout><SEO title={topic.title+" | OptiBay Core"} description={topic.intro} path={"/core/"+topic.slug}/><section className="py-12 sm:py-20"><div className={wrap}><nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-10"><Link to="/" className="hover:text-accent">Home</Link><ChevronRight className="h-4 w-4"/><Link to="/core" className="hover:text-accent">Core</Link><ChevronRight className="h-4 w-4"/><span aria-current="page" className="text-foreground">{topic.title}</span></nav><Experience key={topic.slug} topic={topic}/><p className="mt-10 text-sm text-muted-foreground border-l-2 border-primary/40 pl-4">{topic.note}</p><div className="mt-12 flex flex-wrap gap-4"><Button asChild size="lg"><Link to="/beta">Apply for Beta <ArrowRight className="ml-2 h-4 w-4"/></Link></Button><Button asChild variant="outline" size="lg"><Link to="/core">Explore all of Core</Link></Button></div></div></section></Layout>;
 }

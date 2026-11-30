@@ -313,5 +313,95 @@ export const coreTopics = [
       ]
     ],
     "note": "OptiQueue requires shop activation. Messaging requires appropriate service configuration and consent."
+  },
+  {
+    "slug": "create-ticket",
+    "title": "Create Ticket",
+    "eyebrow": "Customer & vehicle intake",
+    "headline": "Start with the right information.",
+    "intro": "Capture customer, vehicle and requested work in one intake workspace, with existing-record discovery and human review.",
+    "icon": "ClipboardList",
+    "features": [
+      [
+        "Search as you type",
+        "Review existing customer and vehicle matches before creating new records."
+      ],
+      [
+        "Capture the concern",
+        "Keep the customer's words and requested operations together."
+      ],
+      [
+        "Record vehicle location",
+        "Associate the vehicle with its location when known."
+      ],
+      [
+        "Keep responsibility clear",
+        "The creating advisor owns the intake workflow."
+      ]
+    ],
+    "flow": [
+      [
+        "Find the customer",
+        "Review matching records."
+      ],
+      [
+        "Select the vehicle",
+        "Use the appropriate record."
+      ],
+      [
+        "Describe the work",
+        "Record the concern and requested jobs."
+      ],
+      [
+        "Review intake",
+        "Confirm before creating the ticket."
+      ]
+    ],
+    "note": "The shop reviews identity matches and controls record changes. This demonstration does not submit tickets."
+  },
+  {
+    "slug": "customer-legacy",
+    "title": "Customer Legacy",
+    "eyebrow": "People · vehicles · relationships",
+    "headline": "Every customer has a story.",
+    "intro": "Understand recorded relationships between people, households, businesses, fleets and vehicles as they evolve over time.",
+    "icon": "Users",
+    "features": [
+      [
+        "Family continuity",
+        "Explore multigenerational household and vehicle relationships."
+      ],
+      [
+        "Business context",
+        "View recorded drivers, employees and fleet relationships."
+      ],
+      [
+        "Vehicle history",
+        "Follow recorded ownership and service continuity."
+      ],
+      [
+        "Human review",
+        "Keep identity and relationship decisions with authorized shop staff."
+      ]
+    ],
+    "flow": [
+      [
+        "Find a record",
+        "Open the relevant customer."
+      ],
+      [
+        "Explore the tree",
+        "Review recorded relationships."
+      ],
+      [
+        "Inspect context",
+        "Select a person, vehicle or account."
+      ],
+      [
+        "Review changes",
+        "Authorized staff decide how to update records."
+      ]
+    ],
+    "note": "Relationships reflect shop records, not proof of ownership or permission to access another person's information."
   }
 ] as const;

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, CalendarDays, Clock, Grid3x3, Users, Wrench, GraduationCap, Video, IdCard, BookOpen, Network, BarChart3, ClipboardList, Repeat2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import bayGridHero from "@/assets/bay-grid-hero.png";
+import { ProductCapture } from "@/components/ProductCapture";
 
 const audiences = [
   { icon: Wrench, title: "Repair shops", text: "Bring scheduling, people, vehicles and decisions together.", href: "/core", color: "text-primary" },
@@ -10,6 +10,8 @@ const audiences = [
   { icon: GraduationCap, title: "Automotive schools", text: "Help students take their first steps into the industry.", href: "/#schools", color: "text-violet-400" },
 ];
 const coreFeatures = [
+  { icon: ClipboardList, title: "Create Ticket", href: "/core/create-ticket", text: "Capture the customer, vehicle and requested work in a single intake workspace." },
+  { icon: Users, title: "Customer Legacy", href: "/core/customer-legacy", text: "Explore recorded family, business, fleet and vehicle relationships over time." },
   { icon: CalendarDays, title: "Scheduling & dispatch", href: "/core/scheduling", text: "Plan technician workloads, respect bay constraints and manage waiters, due-outs and unfinished work." },
   { icon: Grid3x3, title: "Birdseye", href: "/core/birdseye", text: "See your facility, bays, parking and vehicle locations in one visual workspace." },
   { icon: ClipboardList, title: "Ticket Command Center", href: "/core/ticket-command-center", text: "Keep work, notes, status and responsibility connected to the operational ticket." },
@@ -49,8 +51,8 @@ export default function Home() {
           </div>
           <div className="relative animate-fade-in">
             <div className="relative z-10 rounded-xl overflow-hidden border-2 border-primary/30 shadow-[var(--glow-primary)]">
-              <img src={bayGridHero} alt="Conceptual holographic visualization of automotive shop bays" className="w-full h-auto" />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/30 via-transparent to-background/10 pointer-events-none" />
+              <ProductCapture id="dayboard-dark-desktop" eager/>
+              
             </div>
             <div className="absolute -top-4 -right-4 w-24 h-24 bg-primary/20 rounded-full blur-3xl animate-glow-pulse" />
             <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-accent/20 rounded-full blur-3xl animate-glow-pulse" />
