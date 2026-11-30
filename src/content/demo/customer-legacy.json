@@ -1,0 +1,1834 @@
+{
+  "title": "Customer Legacy relationship scenarios",
+  "synthetic": true,
+  "source": "OptiBay local preview seed definitions (synthetic only); released application 8983d1cdd",
+  "generated": "2026-11-30",
+  "notice": "All people, businesses, vehicles, VINs and plates are fictional. No credentials, contact details, production records or live backend dependencies.",
+  "scenarios": [
+    {
+      "id": "A",
+      "title": "Castellano — multigenerational family",
+      "focus": "Robert Castellano",
+      "detail": "grandparents → parents → adult children, separate households, a car gifted down a generation then sold, a divorce, a child moving out",
+      "data": "full"
+    },
+    {
+      "id": "B",
+      "title": "Diaz — family and business overlap",
+      "focus": "Carlos Diaz",
+      "detail": "household, personal vehicles, Diaz Landscaping LLC and its fleet, a son who drives for the business",
+      "data": "full"
+    },
+    {
+      "id": "C",
+      "title": "Quinn — change over time",
+      "focus": "Natalie Quinn",
+      "detail": "ended partnership and household membership, a vehicle sold to the ex-partner, a corrected relationship, a renamed account",
+      "data": "full"
+    },
+    {
+      "id": "D",
+      "title": "Hale — large network (~28 entities)",
+      "focus": "Gordon Hale",
+      "detail": "three generations plus Hale Logistics with drivers and a fleet",
+      "data": "full"
+    },
+    {
+      "id": "E",
+      "title": "Ruth Simmons — a simple customer",
+      "focus": "Ruth Simmons",
+      "detail": "one individual account, one vehicle",
+      "data": "full"
+    },
+    {
+      "id": "G",
+      "title": "Business vehicle drivers and service history",
+      "focus": "Riverside Plumbing LLC",
+      "detail": "driver assignments, past service visits, imported repair orders from a previous system",
+      "data": "summary (screenshots: legacy-small-business-*)"
+    },
+    {
+      "id": "H1",
+      "title": "Lakeside Electric Co.",
+      "focus": "Lakeside Electric Co.",
+      "detail": "10 employees, one fleet account",
+      "data": "summary"
+    },
+    {
+      "id": "H2",
+      "title": "Northgate Property Services LLC",
+      "focus": "Northgate Property Services LLC",
+      "detail": "20 employees (one former), two fleet groups (HVAC / Plumbing), membership in an independently administered shared fleet (Metro Fleet Partners Inc.)",
+      "data": "summary (screenshots: legacy-fleet-groups-*, legacy-shared-*)"
+    },
+    {
+      "id": "H3",
+      "title": "Summit Regional Logistics & Field Services Inc.",
+      "focus": "Summit Regional Logistics & Field Services Inc.",
+      "detail": "100 employees, one fleet account, unassigned vehicles, historical driver assignments",
+      "data": "summary (screenshots: legacy-large-business-*)"
+    }
+  ],
+  "people": [
+    {
+      "scenario": "A",
+      "key": "walter",
+      "name": "Walter Castellano",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "eleanor",
+      "name": "Eleanor Castellano",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "robert",
+      "name": "Robert Castellano",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "linda",
+      "name": "Linda Castellano",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "susan",
+      "name": "Susan Price",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "mark",
+      "name": "Mark Price",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "emily",
+      "name": "Emily Castellano",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "jamal",
+      "name": "Jamal Reed",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "michael",
+      "name": "Michael Castellano",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "olivia",
+      "name": "Olivia Price",
+      "kind": "individual"
+    },
+    {
+      "scenario": "A",
+      "key": "trevor",
+      "name": "Trevor Banks",
+      "kind": "individual"
+    },
+    {
+      "scenario": "B",
+      "key": "carlos",
+      "name": "Carlos Diaz",
+      "kind": "individual"
+    },
+    {
+      "scenario": "B",
+      "key": "ana",
+      "name": "Ana Diaz",
+      "kind": "individual"
+    },
+    {
+      "scenario": "B",
+      "key": "diego",
+      "name": "Diego Diaz",
+      "kind": "individual"
+    },
+    {
+      "scenario": "B",
+      "key": "sofia",
+      "name": "Sofia Diaz",
+      "kind": "individual"
+    },
+    {
+      "scenario": "B",
+      "key": "luis",
+      "name": "Luis Moreno",
+      "kind": "individual"
+    },
+    {
+      "scenario": "B",
+      "key": "diazllc",
+      "name": "Diaz Landscaping LLC",
+      "kind": "business"
+    },
+    {
+      "scenario": "C",
+      "key": "natalie",
+      "name": "Natalie Quinn",
+      "kind": "individual"
+    },
+    {
+      "scenario": "C",
+      "key": "sean",
+      "name": "Sean Harper",
+      "kind": "individual"
+    },
+    {
+      "scenario": "C",
+      "key": "claire",
+      "name": "Claire Quinn",
+      "kind": "individual"
+    },
+    {
+      "scenario": "C",
+      "key": "raymond",
+      "name": "Raymond Cole",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "gordon",
+      "name": "Gordon Hale",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "patricia",
+      "name": "Patricia Hale",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "margaret",
+      "name": "Margaret Hale",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "henry",
+      "name": "Henry Hale",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "ryan",
+      "name": "Ryan Hale",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "ava",
+      "name": "Ava Hale",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "chloe",
+      "name": "Chloe Hale",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "lucas",
+      "name": "Lucas Bennett",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "nathan",
+      "name": "Nathan Hale",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "halelog",
+      "name": "Hale Logistics Inc.",
+      "kind": "business"
+    },
+    {
+      "scenario": "D",
+      "key": "webb",
+      "name": "Marcus Webb",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "tina",
+      "name": "Tina Alvarez",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "omar",
+      "name": "Omar Haddad",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "gkim",
+      "name": "Grace Kim",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "dylan",
+      "name": "Dylan Foster",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "kevin",
+      "name": "Kevin Osei",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "janet",
+      "name": "Janet Morales",
+      "kind": "individual"
+    },
+    {
+      "scenario": "D",
+      "key": "frank",
+      "name": "Frank Russo",
+      "kind": "individual"
+    },
+    {
+      "scenario": "E",
+      "key": "ruth",
+      "name": "Ruth Simmons",
+      "kind": "individual"
+    }
+  ],
+  "relationships": [
+    {
+      "scenario": "A",
+      "from": "walter",
+      "to": "eleanor",
+      "type": "spouse_partner",
+      "since": "1968-06-15",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "walter",
+      "to": "robert",
+      "type": "parent_of",
+      "since": "1999-04-12",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "eleanor",
+      "to": "robert",
+      "type": "parent_of",
+      "since": "1999-04-12",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "walter",
+      "to": "susan",
+      "type": "parent_of",
+      "since": "2001-03-08",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "eleanor",
+      "to": "susan",
+      "type": "parent_of",
+      "since": "2001-03-08",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "robert",
+      "to": "susan",
+      "type": "sibling",
+      "since": "2001-03-08",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "robert",
+      "to": "linda",
+      "type": "spouse_partner",
+      "since": "1996-09-14",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "susan",
+      "to": "mark",
+      "type": "spouse_partner",
+      "since": "2001-05-19",
+      "ended": "2016-02-01",
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "robert",
+      "to": "emily",
+      "type": "parent_of",
+      "since": "2014-07-22",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "linda",
+      "to": "emily",
+      "type": "parent_of",
+      "since": "2014-07-22",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "robert",
+      "to": "michael",
+      "type": "parent_of",
+      "since": "2016-05-30",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "linda",
+      "to": "michael",
+      "type": "parent_of",
+      "since": "2016-05-30",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "emily",
+      "to": "michael",
+      "type": "sibling",
+      "since": "2016-05-30",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "susan",
+      "to": "olivia",
+      "type": "parent_of",
+      "since": "2019-08-03",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "mark",
+      "to": "olivia",
+      "type": "parent_of",
+      "since": "2019-08-03",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "A",
+      "from": "emily",
+      "to": "jamal",
+      "type": "spouse_partner",
+      "since": "2022-08-20",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "B",
+      "from": "carlos",
+      "to": "ana",
+      "type": "spouse_partner",
+      "since": "2005-10-08",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "B",
+      "from": "carlos",
+      "to": "diego",
+      "type": "parent_of",
+      "since": "2015-04-18",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "B",
+      "from": "ana",
+      "to": "diego",
+      "type": "parent_of",
+      "since": "2015-04-18",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "B",
+      "from": "carlos",
+      "to": "sofia",
+      "type": "parent_of",
+      "since": "2018-09-01",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "B",
+      "from": "ana",
+      "to": "sofia",
+      "type": "parent_of",
+      "since": "2018-09-01",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "B",
+      "from": "diego",
+      "to": "sofia",
+      "type": "sibling",
+      "since": "2018-09-01",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "B",
+      "from": "carlos",
+      "to": "diazllc",
+      "type": "business_contact",
+      "since": "2012-03-01",
+      "ended": null,
+      "note": "Owner of the business (stated by the customer)"
+    },
+    {
+      "scenario": "B",
+      "from": "ana",
+      "to": "diazllc",
+      "type": "business_contact",
+      "since": "2014-01-15",
+      "ended": null,
+      "note": "Keeps the books for the business (stated by the customer)"
+    },
+    {
+      "scenario": "B",
+      "from": "diego",
+      "to": "carlos",
+      "type": "employee_of",
+      "since": "2019-06-01",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "B",
+      "from": "luis",
+      "to": "carlos",
+      "type": "employee_of",
+      "since": "2017-02-13",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "C",
+      "from": "natalie",
+      "to": "sean",
+      "type": "spouse_partner",
+      "since": "2014-04-01",
+      "ended": "2020-09-30",
+      "note": null
+    },
+    {
+      "scenario": "C",
+      "from": "natalie",
+      "to": "raymond",
+      "type": "employee_of",
+      "since": "2015-02-01",
+      "ended": "2022-06-30",
+      "note": null
+    },
+    {
+      "scenario": "C",
+      "from": "natalie",
+      "to": "claire",
+      "type": "sibling",
+      "since": "2016-11-05",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "patricia",
+      "type": "spouse_partner",
+      "since": "1991-07-06",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "margaret",
+      "type": "child_of",
+      "since": "2004-02-10",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "henry",
+      "type": "sibling",
+      "since": "2004-02-10",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "ryan",
+      "type": "parent_of",
+      "since": "2012-06-01",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "patricia",
+      "to": "ryan",
+      "type": "parent_of",
+      "since": "2012-06-01",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "chloe",
+      "type": "parent_of",
+      "since": "2015-08-15",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "patricia",
+      "to": "chloe",
+      "type": "parent_of",
+      "since": "2015-08-15",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "nathan",
+      "type": "parent_of",
+      "since": "2019-09-09",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "patricia",
+      "to": "nathan",
+      "type": "parent_of",
+      "since": "2019-09-09",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "ryan",
+      "to": "ava",
+      "type": "spouse_partner",
+      "since": "2020-05-23",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "chloe",
+      "to": "lucas",
+      "type": "spouse_partner",
+      "since": "2023-10-14",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "halelog",
+      "type": "business_contact",
+      "since": "2006-01-09",
+      "ended": null,
+      "note": "Owner of the business (stated by the customer)"
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "webb",
+      "type": "employer_of",
+      "since": "2016-03-01",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "tina",
+      "type": "employer_of",
+      "since": "2018-05-14",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "omar",
+      "type": "employer_of",
+      "since": "2019-01-07",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "gkim",
+      "type": "employer_of",
+      "since": "2021-04-19",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "dylan",
+      "type": "employer_of",
+      "since": "2022-02-28",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "kevin",
+      "type": "employer_of",
+      "since": "2019-03-11",
+      "ended": "2023-11-30",
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "ryan",
+      "to": "gordon",
+      "type": "employee_of",
+      "since": "2017-06-01",
+      "ended": null,
+      "note": null
+    },
+    {
+      "scenario": "D",
+      "from": "janet",
+      "to": "gordon",
+      "type": "business_contact",
+      "since": "2010-01-04",
+      "ended": null,
+      "note": "Accountant for Hale Logistics (stated by the customer)"
+    },
+    {
+      "scenario": "D",
+      "from": "gordon",
+      "to": "frank",
+      "type": "referred_by",
+      "since": "2006-01-09",
+      "ended": null,
+      "note": null
+    }
+  ],
+  "accounts": [
+    {
+      "scenario": "A",
+      "key": "wehh",
+      "kind": "household",
+      "name": "Walter & Eleanor Castellano household",
+      "members": [
+        {
+          "who": "walter",
+          "role": "primary",
+          "since": "1999-04-12",
+          "until": null
+        },
+        {
+          "who": "eleanor",
+          "role": "member",
+          "since": "1999-04-12",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "A",
+      "key": "rlhh",
+      "kind": "household",
+      "name": "Robert & Linda Castellano household",
+      "members": [
+        {
+          "who": "robert",
+          "role": "primary",
+          "since": "1999-04-12",
+          "until": null
+        },
+        {
+          "who": "linda",
+          "role": "member",
+          "since": "1999-04-12",
+          "until": null
+        },
+        {
+          "who": "emily",
+          "role": "member",
+          "since": "2014-07-22",
+          "until": "2021-07-01"
+        },
+        {
+          "who": "michael",
+          "role": "member",
+          "since": "2016-05-30",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "A",
+      "key": "ejhh",
+      "kind": "household",
+      "name": "Emily Castellano & Jamal Reed household",
+      "members": [
+        {
+          "who": "emily",
+          "role": "primary",
+          "since": "2021-07-01",
+          "until": null
+        },
+        {
+          "who": "jamal",
+          "role": "member",
+          "since": "2022-08-20",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "A",
+      "key": "pricehh",
+      "kind": "household",
+      "name": "Price household",
+      "members": [
+        {
+          "who": "susan",
+          "role": "primary",
+          "since": "2003-02-11",
+          "until": null
+        },
+        {
+          "who": "mark",
+          "role": "member",
+          "since": "2003-02-11",
+          "until": "2016-02-01"
+        },
+        {
+          "who": "olivia",
+          "role": "member",
+          "since": "2019-08-03",
+          "until": "2023-01-15"
+        }
+      ]
+    },
+    {
+      "scenario": "A",
+      "key": "markind",
+      "kind": "individual",
+      "name": "Mark Price",
+      "members": [
+        {
+          "who": "mark",
+          "role": "primary",
+          "since": "2016-02-01",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "A",
+      "key": "oliviaind",
+      "kind": "individual",
+      "name": "Olivia Price",
+      "members": [
+        {
+          "who": "olivia",
+          "role": "primary",
+          "since": "2023-01-15",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "A",
+      "key": "trevorind",
+      "kind": "individual",
+      "name": "Trevor Banks",
+      "members": [
+        {
+          "who": "trevor",
+          "role": "primary",
+          "since": "2024-03-15",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "B",
+      "key": "diazhh",
+      "kind": "household",
+      "name": "Diaz household",
+      "members": [
+        {
+          "who": "carlos",
+          "role": "primary",
+          "since": "2008-05-10",
+          "until": null
+        },
+        {
+          "who": "ana",
+          "role": "member",
+          "since": "2008-05-10",
+          "until": null
+        },
+        {
+          "who": "diego",
+          "role": "member",
+          "since": "2015-04-18",
+          "until": null
+        },
+        {
+          "who": "sofia",
+          "role": "member",
+          "since": "2018-09-01",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "B",
+      "key": "diazfleet",
+      "kind": "fleet",
+      "name": "Diaz Landscaping fleet",
+      "members": [
+        {
+          "who": "diazllc",
+          "role": "primary",
+          "since": "2012-03-01",
+          "until": null
+        },
+        {
+          "who": "carlos",
+          "role": "authorized_contact",
+          "since": "2012-03-01",
+          "until": null
+        },
+        {
+          "who": "ana",
+          "role": "authorized_contact",
+          "since": "2014-01-15",
+          "until": null
+        },
+        {
+          "who": "luis",
+          "role": "driver",
+          "since": "2017-02-13",
+          "until": null
+        },
+        {
+          "who": "diego",
+          "role": "driver",
+          "since": "2019-06-01",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "C",
+      "key": "qhhh",
+      "kind": "household",
+      "name": "Quinn–Harper household",
+      "members": [
+        {
+          "who": "natalie",
+          "role": "primary",
+          "since": "2014-04-01",
+          "until": "2020-09-30"
+        },
+        {
+          "who": "sean",
+          "role": "member",
+          "since": "2014-04-01",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "C",
+      "key": "quinnhh",
+      "kind": "household",
+      "name": "Quinn household",
+      "members": [
+        {
+          "who": "natalie",
+          "role": "primary",
+          "since": "2020-10-01",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "D",
+      "key": "halehh",
+      "kind": "household",
+      "name": "Hale household",
+      "members": [
+        {
+          "who": "gordon",
+          "role": "primary",
+          "since": "1993-04-02",
+          "until": null
+        },
+        {
+          "who": "patricia",
+          "role": "member",
+          "since": "1993-04-02",
+          "until": null
+        },
+        {
+          "who": "nathan",
+          "role": "member",
+          "since": "2019-09-09",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "D",
+      "key": "raHH",
+      "kind": "household",
+      "name": "Ryan & Ava Hale household",
+      "members": [
+        {
+          "who": "ryan",
+          "role": "primary",
+          "since": "2020-05-23",
+          "until": null
+        },
+        {
+          "who": "ava",
+          "role": "member",
+          "since": "2020-05-23",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "D",
+      "key": "clHH",
+      "kind": "household",
+      "name": "Chloe Hale & Lucas Bennett household",
+      "members": [
+        {
+          "who": "chloe",
+          "role": "primary",
+          "since": "2023-10-14",
+          "until": null
+        },
+        {
+          "who": "lucas",
+          "role": "member",
+          "since": "2023-10-14",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "D",
+      "key": "margind",
+      "kind": "individual",
+      "name": "Margaret Hale",
+      "members": [
+        {
+          "who": "margaret",
+          "role": "primary",
+          "since": "2004-02-10",
+          "until": null
+        }
+      ]
+    },
+    {
+      "scenario": "D",
+      "key": "halefleet",
+      "kind": "fleet",
+      "name": "Hale Logistics fleet",
+      "members": [
+        {
+          "who": "halelog",
+          "role": "primary",
+          "since": "2006-01-09",
+          "until": null
+        },
+        {
+          "who": "gordon",
+          "role": "authorized_contact",
+          "since": "2006-01-09",
+          "until": null
+        },
+        {
+          "who": "patricia",
+          "role": "authorized_contact",
+          "since": "2011-03-01",
+          "until": null
+        },
+        {
+          "who": "webb",
+          "role": "driver",
+          "since": "2016-03-01",
+          "until": null
+        },
+        {
+          "who": "tina",
+          "role": "driver",
+          "since": "2018-05-14",
+          "until": null
+        },
+        {
+          "who": "omar",
+          "role": "driver",
+          "since": "2019-01-07",
+          "until": null
+        },
+        {
+          "who": "gkim",
+          "role": "driver",
+          "since": "2021-04-19",
+          "until": null
+        },
+        {
+          "who": "dylan",
+          "role": "driver",
+          "since": "2022-02-28",
+          "until": null
+        },
+        {
+          "who": "kevin",
+          "role": "driver",
+          "since": "2019-03-11",
+          "until": "2023-11-30"
+        }
+      ]
+    },
+    {
+      "scenario": "E",
+      "key": "ruthind",
+      "kind": "individual",
+      "name": "Ruth Simmons",
+      "members": [
+        {
+          "who": "ruth",
+          "role": "primary",
+          "since": "2010-06-21",
+          "until": null
+        }
+      ]
+    }
+  ],
+  "vehicles": [
+    {
+      "scenario": "A",
+      "key": "lesabre",
+      "year": 1998,
+      "make": "Buick",
+      "model": "LeSabre",
+      "gvwrLbs": 3600,
+      "vin": "5LEGACY0000000001",
+      "plate": "LG0001"
+    },
+    {
+      "scenario": "A",
+      "key": "avalon",
+      "year": 2012,
+      "make": "Toyota",
+      "model": "Avalon",
+      "gvwrLbs": 4600,
+      "vin": "5LEGACY0000000002",
+      "plate": "LG0002"
+    },
+    {
+      "scenario": "A",
+      "key": "f150",
+      "year": 2018,
+      "make": "Ford",
+      "model": "F-150",
+      "gvwrLbs": 6100,
+      "vin": "5LEGACY0000000003",
+      "plate": "LG0003"
+    },
+    {
+      "scenario": "A",
+      "key": "crv",
+      "year": 2020,
+      "make": "Honda",
+      "model": "CR-V",
+      "gvwrLbs": 4600,
+      "vin": "5LEGACY0000000004",
+      "plate": "LG0004"
+    },
+    {
+      "scenario": "A",
+      "key": "cx5",
+      "year": 2023,
+      "make": "Mazda",
+      "model": "CX-5",
+      "gvwrLbs": 4600,
+      "vin": "5LEGACY0000000005",
+      "plate": "LG0005"
+    },
+    {
+      "scenario": "A",
+      "key": "wrangler",
+      "year": 2016,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "gvwrLbs": 5000,
+      "vin": "5LEGACY0000000006",
+      "plate": "LG0006"
+    },
+    {
+      "scenario": "A",
+      "key": "forester",
+      "year": 2019,
+      "make": "Subaru",
+      "model": "Forester",
+      "gvwrLbs": 4500,
+      "vin": "5LEGACY0000000007",
+      "plate": "LG0007"
+    },
+    {
+      "scenario": "A",
+      "key": "soul",
+      "year": 2021,
+      "make": "Kia",
+      "model": "Soul",
+      "gvwrLbs": 3900,
+      "vin": "5LEGACY0000000008",
+      "plate": "LG0008"
+    },
+    {
+      "scenario": "A",
+      "key": "pilot10",
+      "year": 2010,
+      "make": "Honda",
+      "model": "Pilot",
+      "gvwrLbs": 5900,
+      "vin": "5LEGACY0000000009",
+      "plate": "LG0009"
+    },
+    {
+      "scenario": "B",
+      "key": "highlander",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "Highlander",
+      "gvwrLbs": 6000,
+      "vin": "5LEGACY0000000010",
+      "plate": "LG0010"
+    },
+    {
+      "scenario": "B",
+      "key": "odyssey",
+      "year": 2019,
+      "make": "Honda",
+      "model": "Odyssey",
+      "gvwrLbs": 6000,
+      "vin": "5LEGACY0000000011",
+      "plate": "LG0011"
+    },
+    {
+      "scenario": "B",
+      "key": "f250",
+      "year": 2020,
+      "make": "Ford",
+      "model": "F-250 Super Duty",
+      "gvwrLbs": 10000,
+      "vin": "5LEGACY0000000012",
+      "plate": "LG0012"
+    },
+    {
+      "scenario": "B",
+      "key": "silverado",
+      "year": 2018,
+      "make": "Chevrolet",
+      "model": "Silverado 2500HD",
+      "gvwrLbs": 9900,
+      "vin": "5LEGACY0000000013",
+      "plate": "LG0013"
+    },
+    {
+      "scenario": "B",
+      "key": "transitb",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Transit 250",
+      "gvwrLbs": 9070,
+      "vin": "5LEGACY0000000014",
+      "plate": "LG0014"
+    },
+    {
+      "scenario": "C",
+      "key": "jetta",
+      "year": 2014,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "gvwrLbs": 4100,
+      "vin": "5LEGACY0000000015",
+      "plate": "LG0015"
+    },
+    {
+      "scenario": "C",
+      "key": "tucson",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "gvwrLbs": 4600,
+      "vin": "5LEGACY0000000016",
+      "plate": "LG0016"
+    },
+    {
+      "scenario": "D",
+      "key": "navigator",
+      "year": 2022,
+      "make": "Lincoln",
+      "model": "Navigator",
+      "gvwrLbs": 7300,
+      "vin": "5LEGACY0000000017",
+      "plate": "LG0017"
+    },
+    {
+      "scenario": "D",
+      "key": "ram",
+      "year": 2019,
+      "make": "Ram",
+      "model": "1500",
+      "gvwrLbs": 6900,
+      "vin": "5LEGACY0000000018",
+      "plate": "LG0018"
+    },
+    {
+      "scenario": "D",
+      "key": "enclave",
+      "year": 2015,
+      "make": "Buick",
+      "model": "Enclave",
+      "gvwrLbs": 6000,
+      "vin": "5LEGACY0000000019",
+      "plate": "LG0019"
+    },
+    {
+      "scenario": "D",
+      "key": "npr",
+      "year": 2021,
+      "make": "Isuzu",
+      "model": "NPR HD",
+      "gvwrLbs": 14500,
+      "vin": "5LEGACY0000000020",
+      "plate": "LG0020"
+    },
+    {
+      "scenario": "D",
+      "key": "e450",
+      "year": 2020,
+      "make": "Ford",
+      "model": "E-450",
+      "gvwrLbs": 14500,
+      "vin": "5LEGACY0000000021",
+      "plate": "LG0021"
+    },
+    {
+      "scenario": "D",
+      "key": "t350a",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Transit 350 (unit 14)",
+      "gvwrLbs": 9500,
+      "vin": "5LEGACY0000000022",
+      "plate": "LG0022"
+    },
+    {
+      "scenario": "D",
+      "key": "t350b",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Transit 350 (unit 15)",
+      "gvwrLbs": 9500,
+      "vin": "5LEGACY0000000023",
+      "plate": "LG0023"
+    },
+    {
+      "scenario": "D",
+      "key": "express",
+      "year": 2019,
+      "make": "Chevrolet",
+      "model": "Express 3500",
+      "gvwrLbs": 9900,
+      "vin": "5LEGACY0000000024",
+      "plate": "LG0024"
+    },
+    {
+      "scenario": "D",
+      "key": "promaster",
+      "year": 2023,
+      "make": "Ram",
+      "model": "ProMaster 2500",
+      "gvwrLbs": 9000,
+      "vin": "5LEGACY0000000025",
+      "plate": "LG0025"
+    },
+    {
+      "scenario": "E",
+      "key": "corolla",
+      "year": 2017,
+      "make": "Toyota",
+      "model": "Corolla",
+      "gvwrLbs": 3900,
+      "vin": "5LEGACY0000000026",
+      "plate": "LG0026"
+    }
+  ],
+  "vehicleRelationships": [
+    {
+      "scenario": "A",
+      "vehicle": "lesabre",
+      "who": "walter",
+      "relationship": "owner",
+      "since": "1998-05-01",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "avalon",
+      "who": "eleanor",
+      "relationship": "owner",
+      "since": "2012-09-17",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "avalon",
+      "who": "walter",
+      "relationship": "co_owner",
+      "since": "2012-09-17",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "f150",
+      "who": "robert",
+      "relationship": "owner",
+      "since": "2018-03-24",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "crv",
+      "who": "linda",
+      "relationship": "owner",
+      "since": "2020-01-11",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "crv",
+      "who": "robert",
+      "relationship": "co_owner",
+      "since": "2020-01-11",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "cx5",
+      "who": "emily",
+      "relationship": "owner",
+      "since": "2023-04-02",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "cx5",
+      "who": "jamal",
+      "relationship": "driver",
+      "since": "2023-04-02",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "wrangler",
+      "who": "michael",
+      "relationship": "owner",
+      "since": "2016-06-18",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "forester",
+      "who": "susan",
+      "relationship": "owner",
+      "since": "2019-10-05",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "soul",
+      "who": "olivia",
+      "relationship": "owner",
+      "since": "2021-07-30",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "pilot10",
+      "who": "mark",
+      "relationship": "co_owner",
+      "since": "2010-04-10",
+      "until": null
+    },
+    {
+      "scenario": "A",
+      "vehicle": "pilot10",
+      "who": "susan",
+      "relationship": "co_owner",
+      "since": "2010-04-10",
+      "until": "2016-02-01"
+    },
+    {
+      "scenario": "B",
+      "vehicle": "highlander",
+      "who": "carlos",
+      "relationship": "owner",
+      "since": "2021-02-20",
+      "until": null
+    },
+    {
+      "scenario": "B",
+      "vehicle": "odyssey",
+      "who": "ana",
+      "relationship": "owner",
+      "since": "2019-05-04",
+      "until": null
+    },
+    {
+      "scenario": "B",
+      "vehicle": "odyssey",
+      "who": "carlos",
+      "relationship": "co_owner",
+      "since": "2019-05-04",
+      "until": null
+    },
+    {
+      "scenario": "B",
+      "vehicle": "f250",
+      "who": "diazllc",
+      "relationship": "owner",
+      "since": "2020-03-09",
+      "until": null
+    },
+    {
+      "scenario": "B",
+      "vehicle": "f250",
+      "who": "diego",
+      "relationship": "driver",
+      "since": "2020-03-09",
+      "until": null
+    },
+    {
+      "scenario": "B",
+      "vehicle": "silverado",
+      "who": "diazllc",
+      "relationship": "owner",
+      "since": "2018-07-16",
+      "until": null
+    },
+    {
+      "scenario": "B",
+      "vehicle": "silverado",
+      "who": "luis",
+      "relationship": "driver",
+      "since": "2018-07-16",
+      "until": null
+    },
+    {
+      "scenario": "B",
+      "vehicle": "transitb",
+      "who": "diazllc",
+      "relationship": "owner",
+      "since": "2022-04-01",
+      "until": null
+    },
+    {
+      "scenario": "B",
+      "vehicle": "transitb",
+      "who": "carlos",
+      "relationship": "fleet_operator",
+      "since": "2022-04-01",
+      "until": null
+    },
+    {
+      "scenario": "C",
+      "vehicle": "jetta",
+      "who": "natalie",
+      "relationship": "owner",
+      "since": "2014-05-12",
+      "until": null
+    },
+    {
+      "scenario": "C",
+      "vehicle": "tucson",
+      "who": "natalie",
+      "relationship": "owner",
+      "since": "2021-03-20",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "navigator",
+      "who": "gordon",
+      "relationship": "owner",
+      "since": "2022-01-15",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "ram",
+      "who": "gordon",
+      "relationship": "co_owner",
+      "since": "2019-08-08",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "ram",
+      "who": "patricia",
+      "relationship": "co_owner",
+      "since": "2019-08-08",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "enclave",
+      "who": "margaret",
+      "relationship": "owner",
+      "since": "2015-11-02",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "npr",
+      "who": "halelog",
+      "relationship": "owner",
+      "since": "2021-02-01",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "npr",
+      "who": "webb",
+      "relationship": "driver",
+      "since": "2021-02-01",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "npr",
+      "who": "gordon",
+      "relationship": "fleet_operator",
+      "since": "2021-02-01",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "e450",
+      "who": "halelog",
+      "relationship": "owner",
+      "since": "2020-06-10",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "e450",
+      "who": "tina",
+      "relationship": "driver",
+      "since": "2020-06-10",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "e450",
+      "who": "gordon",
+      "relationship": "fleet_operator",
+      "since": "2020-06-10",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "t350a",
+      "who": "halelog",
+      "relationship": "owner",
+      "since": "2022-03-03",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "t350a",
+      "who": "omar",
+      "relationship": "driver",
+      "since": "2022-03-03",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "t350a",
+      "who": "gordon",
+      "relationship": "fleet_operator",
+      "since": "2022-03-03",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "t350b",
+      "who": "halelog",
+      "relationship": "owner",
+      "since": "2022-03-03",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "t350b",
+      "who": "gkim",
+      "relationship": "driver",
+      "since": "2022-03-03",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "t350b",
+      "who": "gordon",
+      "relationship": "fleet_operator",
+      "since": "2022-03-03",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "express",
+      "who": "halelog",
+      "relationship": "owner",
+      "since": "2019-04-22",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "express",
+      "who": "dylan",
+      "relationship": "driver",
+      "since": "2022-02-28",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "express",
+      "who": "gordon",
+      "relationship": "fleet_operator",
+      "since": "2019-04-22",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "promaster",
+      "who": "halelog",
+      "relationship": "owner",
+      "since": "2023-01-30",
+      "until": null
+    },
+    {
+      "scenario": "D",
+      "vehicle": "promaster",
+      "who": "kevin",
+      "relationship": "driver",
+      "since": "2023-01-30",
+      "until": "2023-11-30"
+    },
+    {
+      "scenario": "D",
+      "vehicle": "promaster",
+      "who": "gordon",
+      "relationship": "fleet_operator",
+      "since": "2023-01-30",
+      "until": null
+    },
+    {
+      "scenario": "E",
+      "vehicle": "corolla",
+      "who": "ruth",
+      "relationship": "owner",
+      "since": "2017-08-12",
+      "until": null
+    }
+  ],
+  "ownershipTransfers": [
+    {
+      "scenario": "A",
+      "vehicle": "lesabre",
+      "to": "emily",
+      "kind": "gift",
+      "effective": "2017-06-10",
+      "reason": "Given by her grandfather (synthetic)"
+    },
+    {
+      "scenario": "A",
+      "vehicle": "lesabre",
+      "to": "trevor",
+      "kind": "sale",
+      "effective": "2024-03-15",
+      "reason": "Private sale (synthetic)"
+    },
+    {
+      "scenario": "C",
+      "vehicle": "jetta",
+      "to": "sean",
+      "kind": "sale",
+      "effective": "2021-03-01",
+      "reason": "Sold to Sean Harper (synthetic)"
+    }
+  ]
+}

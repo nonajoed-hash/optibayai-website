@@ -1,0 +1,767 @@
+{
+  "title": "Maple Street Auto — demo shop",
+  "synthetic": true,
+  "source": "OptiBay local preview seed definitions (synthetic only); released application 8983d1cdd",
+  "generated": "2026-11-30",
+  "notice": "All people, businesses, vehicles, VINs and plates are fictional. No credentials, contact details, production records or live backend dependencies.",
+  "shop": {
+    "name": "Maple Street Auto",
+    "organization": "Maple Street Auto Group",
+    "tier": "CORE",
+    "timeZone": "shop-local (times below are local to the demo day)",
+    "hours": {
+      "sunday": {
+        "open": "07:00",
+        "close": "18:00"
+      },
+      "monday": {
+        "open": "07:00",
+        "close": "18:00"
+      },
+      "tuesday": {
+        "open": "07:00",
+        "close": "18:00"
+      },
+      "wednesday": {
+        "open": "07:00",
+        "close": "18:00"
+      },
+      "thursday": {
+        "open": "07:00",
+        "close": "18:00"
+      },
+      "friday": {
+        "open": "07:00",
+        "close": "18:00"
+      },
+      "saturday": {
+        "open": "07:00",
+        "close": "18:00"
+      }
+    }
+  },
+  "staff": [
+    {
+      "key": "owner",
+      "name": "Olivia Owner",
+      "role": "OWNER",
+      "workRoles": null,
+      "technician": false
+    },
+    {
+      "key": "manager",
+      "name": "Marcus Manager",
+      "role": "MANAGER",
+      "workRoles": null,
+      "technician": false
+    },
+    {
+      "key": "sam",
+      "name": "Sam Advisor",
+      "role": "SERVICE_WRITER",
+      "workRoles": null,
+      "technician": false
+    },
+    {
+      "key": "priya",
+      "name": "Priya Advisor",
+      "role": "SERVICE_WRITER",
+      "workRoles": null,
+      "technician": false
+    },
+    {
+      "key": "tom",
+      "name": "Tom Technician",
+      "role": "TECHNICIAN",
+      "workRoles": [
+        "TECHNICIAN"
+      ],
+      "technician": true
+    },
+    {
+      "key": "rosa",
+      "name": "Rosa Technician",
+      "role": "TECHNICIAN",
+      "workRoles": [
+        "TECHNICIAN"
+      ],
+      "technician": true
+    },
+    {
+      "key": "dev",
+      "name": "Dev Technician",
+      "role": "TECHNICIAN",
+      "workRoles": [
+        "TECHNICIAN"
+      ],
+      "technician": true
+    },
+    {
+      "key": "dana",
+      "name": "Dana Detail",
+      "role": "STAFF",
+      "workRoles": [
+        "DETAIL_SPECIALIST"
+      ],
+      "technician": true
+    },
+    {
+      "key": "drew",
+      "name": "Drew Dispatcher",
+      "role": "DISPATCHER",
+      "workRoles": null,
+      "technician": false
+    },
+    {
+      "key": "ada",
+      "name": "Ada Auditor",
+      "role": "AUDITOR",
+      "workRoles": null,
+      "technician": false
+    },
+    {
+      "key": "morgan",
+      "name": "Morgan Tech+Advisor",
+      "role": "TECHNICIAN",
+      "workRoles": [
+        "TECHNICIAN",
+        "SERVICE_ADVISOR"
+      ],
+      "technician": true
+    }
+  ],
+  "technicians": [
+    {
+      "key": "tom",
+      "name": "Tom Technician",
+      "title": "Technician",
+      "skillTier": 5,
+      "efficiencyPercent": 100,
+      "present": true,
+      "shift": {
+        "start": "07:00",
+        "end": "17:30"
+      },
+      "weeklyHours": {
+        "sunday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "monday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "tuesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "wednesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "thursday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "friday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "saturday": {
+          "start": "07:00",
+          "end": "17:30"
+        }
+      }
+    },
+    {
+      "key": "rosa",
+      "name": "Rosa Technician",
+      "title": "Technician",
+      "skillTier": 8,
+      "efficiencyPercent": 115,
+      "present": true,
+      "shift": {
+        "start": "07:00",
+        "end": "17:30"
+      },
+      "weeklyHours": {
+        "sunday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "monday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "tuesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "wednesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "thursday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "friday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "saturday": {
+          "start": "07:00",
+          "end": "17:30"
+        }
+      }
+    },
+    {
+      "key": "dev",
+      "name": "Dev Technician",
+      "title": "Technician",
+      "skillTier": 3,
+      "efficiencyPercent": 100,
+      "present": true,
+      "shift": {
+        "start": "07:00",
+        "end": "17:30"
+      },
+      "weeklyHours": {
+        "sunday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "monday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "tuesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "wednesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "thursday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "friday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "saturday": {
+          "start": "07:00",
+          "end": "17:30"
+        }
+      }
+    },
+    {
+      "key": "dana",
+      "name": "Dana Detail",
+      "title": "Specialist",
+      "skillTier": 5,
+      "efficiencyPercent": 100,
+      "present": true,
+      "shift": {
+        "start": "07:00",
+        "end": "17:30"
+      },
+      "weeklyHours": {
+        "sunday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "monday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "tuesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "wednesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "thursday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "friday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "saturday": {
+          "start": "07:00",
+          "end": "17:30"
+        }
+      }
+    },
+    {
+      "key": "morgan",
+      "name": "Morgan Tech+Advisor",
+      "title": "Technician",
+      "skillTier": 5,
+      "efficiencyPercent": 100,
+      "present": true,
+      "shift": {
+        "start": "07:00",
+        "end": "17:30"
+      },
+      "weeklyHours": {
+        "sunday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "monday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "tuesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "wednesday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "thursday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "friday": {
+          "start": "07:00",
+          "end": "17:30"
+        },
+        "saturday": {
+          "start": "07:00",
+          "end": "17:30"
+        }
+      }
+    }
+  ],
+  "facility": {
+    "units": "canvas units (Birdseye floor plan)",
+    "bays": [
+      {
+        "name": "Lift 1",
+        "number": 1,
+        "category": "general",
+        "kind": "Lift",
+        "liftCapacityLbs": 10000,
+        "assignedTech": "tom",
+        "rect": {
+          "x": 360,
+          "y": 300,
+          "width": 140,
+          "height": 220
+        }
+      },
+      {
+        "name": "Lift 2",
+        "number": 2,
+        "category": "general",
+        "kind": "Lift",
+        "liftCapacityLbs": 10000,
+        "assignedTech": "rosa",
+        "rect": {
+          "x": 520,
+          "y": 300,
+          "width": 140,
+          "height": 220
+        }
+      },
+      {
+        "name": "Lift 3",
+        "number": 3,
+        "category": "general",
+        "kind": "Lift",
+        "liftCapacityLbs": 9000,
+        "assignedTech": "dev",
+        "rect": {
+          "x": 680,
+          "y": 300,
+          "width": 140,
+          "height": 220
+        }
+      },
+      {
+        "name": "Lift 4 (light duty)",
+        "number": 4,
+        "category": "general",
+        "kind": "Lift",
+        "liftCapacityLbs": 7000,
+        "assignedTech": null,
+        "rect": {
+          "x": 840,
+          "y": 300,
+          "width": 140,
+          "height": 220
+        }
+      },
+      {
+        "name": "Alignment Rack",
+        "number": 5,
+        "category": "specialty",
+        "kind": "Alignment",
+        "liftCapacityLbs": 12000,
+        "assignedTech": null,
+        "rect": {
+          "x": 1000,
+          "y": 300,
+          "width": 140,
+          "height": 220
+        }
+      },
+      {
+        "name": "Detail Bay",
+        "number": 6,
+        "category": "specialty",
+        "kind": "Flat",
+        "liftCapacityLbs": null,
+        "assignedTech": "dana",
+        "rect": {
+          "x": 1160,
+          "y": 300,
+          "width": 140,
+          "height": 220
+        }
+      },
+      {
+        "name": "Express Flat",
+        "number": 7,
+        "category": "general",
+        "kind": "Flat",
+        "liftCapacityLbs": null,
+        "assignedTech": "morgan",
+        "rect": {
+          "x": 1320,
+          "y": 300,
+          "width": 140,
+          "height": 220
+        }
+      }
+    ],
+    "parkingLot": {
+      "name": "Front lot",
+      "spots": [
+        {
+          "label": "P1",
+          "polygon": [
+            [
+              290,
+              700
+            ],
+            [
+              370,
+              700
+            ],
+            [
+              370,
+              840
+            ],
+            [
+              290,
+              840
+            ],
+            [
+              290,
+              700
+            ]
+          ]
+        },
+        {
+          "label": "P2",
+          "polygon": [
+            [
+              380,
+              700
+            ],
+            [
+              460,
+              700
+            ],
+            [
+              460,
+              840
+            ],
+            [
+              380,
+              840
+            ],
+            [
+              380,
+              700
+            ]
+          ]
+        },
+        {
+          "label": "P3",
+          "polygon": [
+            [
+              470,
+              700
+            ],
+            [
+              550,
+              700
+            ],
+            [
+              550,
+              840
+            ],
+            [
+              470,
+              840
+            ],
+            [
+              470,
+              700
+            ]
+          ]
+        },
+        {
+          "label": "P4",
+          "polygon": [
+            [
+              560,
+              700
+            ],
+            [
+              640,
+              700
+            ],
+            [
+              640,
+              840
+            ],
+            [
+              560,
+              840
+            ],
+            [
+              560,
+              700
+            ]
+          ]
+        },
+        {
+          "label": "P5",
+          "polygon": [
+            [
+              650,
+              700
+            ],
+            [
+              730,
+              700
+            ],
+            [
+              730,
+              840
+            ],
+            [
+              650,
+              840
+            ],
+            [
+              650,
+              700
+            ]
+          ]
+        },
+        {
+          "label": "P6",
+          "polygon": [
+            [
+              740,
+              700
+            ],
+            [
+              820,
+              700
+            ],
+            [
+              820,
+              840
+            ],
+            [
+              740,
+              840
+            ],
+            [
+              740,
+              700
+            ]
+          ]
+        },
+        {
+          "label": "P7",
+          "polygon": [
+            [
+              830,
+              700
+            ],
+            [
+              910,
+              700
+            ],
+            [
+              910,
+              840
+            ],
+            [
+              830,
+              840
+            ],
+            [
+              830,
+              700
+            ]
+          ]
+        },
+        {
+          "label": "P8",
+          "polygon": [
+            [
+              920,
+              700
+            ],
+            [
+              1000,
+              700
+            ],
+            [
+              1000,
+              840
+            ],
+            [
+              920,
+              840
+            ],
+            [
+              920,
+              700
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "jobMenu": [
+    {
+      "category": "Maintenance",
+      "submenu": "Oil",
+      "name": "Synthetic Oil & Filter Change",
+      "standardMinutes": 36,
+      "bayRequirement": "Lift",
+      "skillLevel": 1
+    },
+    {
+      "category": "Maintenance",
+      "submenu": "Tires",
+      "name": "Tire Rotation & Balance",
+      "standardMinutes": 42,
+      "bayRequirement": "Lift",
+      "skillLevel": 1
+    },
+    {
+      "category": "Brakes",
+      "submenu": "Pads",
+      "name": "Front Brake Pads & Rotors",
+      "standardMinutes": 108,
+      "bayRequirement": "Lift",
+      "skillLevel": 2
+    },
+    {
+      "category": "Brakes",
+      "submenu": "Fluid",
+      "name": "Brake Fluid Flush",
+      "standardMinutes": 48,
+      "bayRequirement": "Lift",
+      "skillLevel": 1
+    },
+    {
+      "category": "Steering & Suspension",
+      "submenu": "Alignment",
+      "name": "Four-Wheel Alignment",
+      "standardMinutes": 66,
+      "bayRequirement": "Alignment",
+      "skillLevel": 2
+    },
+    {
+      "category": "Diagnostics",
+      "submenu": "Check Engine",
+      "name": "Check Engine Light Diagnosis",
+      "standardMinutes": 60,
+      "bayRequirement": "Flat",
+      "skillLevel": 3
+    },
+    {
+      "category": "Electrical",
+      "submenu": "Battery",
+      "name": "Battery Test & Replacement",
+      "standardMinutes": 30,
+      "bayRequirement": "Flat",
+      "skillLevel": 1
+    },
+    {
+      "category": "HVAC",
+      "submenu": "A/C",
+      "name": "A/C Performance Check & Recharge",
+      "standardMinutes": 72,
+      "bayRequirement": "Flat",
+      "skillLevel": 2
+    },
+    {
+      "category": "Engine",
+      "submenu": "Cooling",
+      "name": "Water Pump & Thermostat",
+      "standardMinutes": 210,
+      "bayRequirement": "Lift",
+      "skillLevel": 4
+    },
+    {
+      "category": "Drivetrain",
+      "submenu": "Transmission",
+      "name": "Transmission Fluid Service",
+      "standardMinutes": 60,
+      "bayRequirement": "Lift",
+      "skillLevel": 2
+    },
+    {
+      "category": "Detail",
+      "submenu": "Interior",
+      "name": "Full Interior Detail",
+      "standardMinutes": 150,
+      "bayRequirement": "Flat",
+      "skillLevel": 1
+    },
+    {
+      "category": "Inspection",
+      "submenu": "Multi-point",
+      "name": "Courtesy Multi-Point Inspection",
+      "standardMinutes": 24,
+      "bayRequirement": "Flat",
+      "skillLevel": 1
+    },
+    {
+      "category": "Engine",
+      "submenu": "Timing",
+      "name": "Timing Belt & Water Pump",
+      "standardMinutes": 300,
+      "bayRequirement": "Lift",
+      "skillLevel": 5
+    },
+    {
+      "category": "Electrical",
+      "submenu": "Lighting",
+      "name": "Headlight Bulb Replacement",
+      "standardMinutes": 18,
+      "bayRequirement": "Flat",
+      "skillLevel": 1
+    }
+  ]
+}
