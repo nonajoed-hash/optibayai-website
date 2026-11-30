@@ -287,7 +287,7 @@ export const coreTopics = [
       ],
       [
         "Customer messages",
-        "Support two-way texting and appointment reminders where messaging services are configured and consent is obtained."
+        "Messaging workflows are designed for two-way texting and appointment reminders, subject to provider verification, configuration and consent."
       ],
       [
         "Internal notifications",
@@ -312,7 +312,7 @@ export const coreTopics = [
         "Coordinate the resulting work in the operational board."
       ]
     ],
-    "note": "OptiQueue requires shop activation. Messaging requires appropriate service configuration and consent."
+    "note": "OptiQueue requires shop activation. SMS availability is subject to provider verification, configuration and consent; end-to-end messaging is not being advertised as ready."
   },
   {
     "slug": "create-ticket",
@@ -357,7 +357,7 @@ export const coreTopics = [
         "Confirm before creating the ticket."
       ]
     ],
-    "note": "The shop reviews identity matches and controls record changes. This demonstration does not submit tickets."
+    "note": "The shop reviews identity matches and controls record changes."
   },
   {
     "slug": "customer-legacy",

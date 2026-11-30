@@ -30,14 +30,14 @@ export default function Pricing() {
     },
     {
       name: "Catalyst",
-      description: "Adaptive intelligence and confidence-gated automation. In development.",
+      description: "Adaptive intelligence and advanced shop capabilities. Public availability to be announced.",
       price: "Coming Soon",
       features: []
     },
     {
       name: "Enterprise",
-      description: "Organizational intelligence for multi-location operations. In development.",
-      price: "Custom",
+      description: "Organizational intelligence. Public availability to be announced.",
+      price: "Coming Soon",
       features: []
     }
   ];
@@ -60,7 +60,7 @@ export default function Pricing() {
               </span>
             </h1>
             <p className="text-lg text-muted-foreground">
-              Core is in private beta. Catalyst and Enterprise are future products.
+              Core is in private beta. Public availability of Catalyst and Enterprise will be announced separately.
             </p>
           </div>
 
