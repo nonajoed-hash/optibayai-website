@@ -1,73 +1,43 @@
-# Welcome to your Lovable project
+# OptiBay AI marketing website
 
-## Project info
+The public website at https://www.optibayai.com (Vite, React, TypeScript, Tailwind CSS, shadcn/ui). It is independent
+of its original site builder: it is built and hosted by Vercel (project `optibayai-website`) from this repository, and its two form
+functions run in the website's own Supabase project.
 
-**URL**: https://lovable.dev/projects/120a3405-5eb1-4b75-80d2-5a8879325acf
-
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/120a3405-5eb1-4b75-80d2-5a8879325acf) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Local development
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+npm ci
+npm run dev      # http://localhost:8080
+npm test         # configuration and independence checks
+npm run build    # runs the independence check first (prebuild)
 ```
 
-**Edit a file directly in GitHub**
+On any origin other than https://optibayai.com and https://www.optibayai.com (local, Vercel previews) the forms
+validate locally and never send, and a preview banner is shown.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Deployment configuration (Vercel, Production)
 
-**Use GitHub Codespaces**
+| Variable | Value |
+|---|---|
+| `VITE_BETA_SIGNUP_ENDPOINT` | `https://<website-project-ref>.supabase.co/functions/v1/submit-beta-signup` |
+| `VITE_CONTACT_SUBMIT_ENDPOINT` | `https://<website-project-ref>.supabase.co/functions/v1/submit-contact` |
+| `VITE_APP_LOGIN_URL` | optional; defaults to `https://app.optibayai.com/auth` |
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+There is no fallback backend: a production build (`VERCEL_ENV=production`, or `REQUIRE_BACKEND_CONFIG=1`) stops if
+either endpoint is missing, is not a Supabase function URL, uses two different projects, or points at a retired
+backend (`scripts/backend-config.mjs`).
 
-## What technologies are used for this project?
+## Supabase (website project, `supabase/`)
 
-This project is built with:
+- `submit-beta-signup`: validates the origin and forwards the application to the OptiBay app's beta sign-up handler
+  (`TARGET_BETA_SIGNUP_ENDPOINT` secret). Without that secret it answers 503 and forwards nothing.
+- `submit-contact`: validates, rate-limits, stores the message in `contact_submissions` and notifies the support
+  mailbox through Resend (`RESEND_API_KEY` secret). Without the key the message is stored and no e-mail is attempted.
+- Both allow only the canonical website origins (and localhost for development); `verify_jwt = false`.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Independence guard
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/120a3405-5eb1-4b75-80d2-5a8879325acf) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+`scripts/check-independence.mjs` runs before every build and in `npm test`. It fails on any dependency on the former
+hosting platform: its packages, imports, hosts, project files or retired backend. Historical material is kept in
+`docs/history/`.

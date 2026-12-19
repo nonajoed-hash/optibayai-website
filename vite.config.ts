@@ -1,8 +1,8 @@
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { readFileSync, writeFileSync } from "node:fs";
-import { componentTagger } from "lovable-tagger";
+import { backendConfigProblems, requiresBackendConfig } from "./scripts/backend-config.mjs";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
@@ -10,7 +10,17 @@ export default defineConfig(({ mode }) => ({
     host: "::",
     port: 8080,
   },
-  plugins: [react(), mode === "development" && componentTagger(), {
+  plugins: [react(), {
+    // LDI-01: the form endpoints are explicit deployment configuration; a production build never falls back.
+    name: "require-backend-config",
+    apply: "build" as const,
+    buildStart() {
+      const env = { ...loadEnv(mode, process.cwd(), ""), ...process.env };
+      if (!requiresBackendConfig(env)) return;
+      const problems = backendConfigProblems(env);
+      if (problems.length) this.error(`Website backend configuration is incomplete:\n- ${problems.join("\n- ")}`);
+    },
+  }, {
     name: "preview-noindex",
     apply: "build" as const,
     transformIndexHtml() {
@@ -23,7 +33,7 @@ export default defineConfig(({ mode }) => ({
       const html = readFileSync(sms, "utf8");
       writeFileSync(sms, html.replace('name="robots" content="index,follow"', 'name="robots" content="noindex,nofollow"'));
     },
-  }].filter(Boolean),
+  }],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

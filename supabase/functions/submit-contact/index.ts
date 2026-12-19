@@ -1,7 +1,16 @@
 import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import { getCorsHeaders, isOriginAllowed } from "../_shared/cors.ts";
+import { escapeHtml } from "../_shared/html.ts";
 
 const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY");
+// The Resend endpoint. A local test may point RESEND_API_URL at a local capture server instead; any other value is
+// ignored, so a deployed function can only ever reach Resend itself.
+const RESEND_DEFAULT_URL = "https://api.resend.com/emails";
+const RESEND_LOCAL_OVERRIDE = /^http:\/\/(localhost|127\.0\.0\.1|host\.docker\.internal)(:\d+)?\//;
+const RESEND_API_URL = RESEND_LOCAL_OVERRIDE.test(Deno.env.get("RESEND_API_URL") ?? "")
+  ? Deno.env.get("RESEND_API_URL")!
+  : RESEND_DEFAULT_URL;
 
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
 const SUPABASE_SERVICE_ROLE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
@@ -19,28 +28,6 @@ const VALID_SUBJECTS = [
   "Other"
 ] as const;
 
-// Strict CORS - only these origins are allowed
-const ALLOWED_ORIGINS = [
-  'https://optibayai.com',
-  'https://www.optibayai.com',
-  'http://localhost:5173',
-  'http://localhost:8080',
-];
-
-function isOriginAllowed(origin: string | null): boolean {
-  if (!origin) return false;
-  return ALLOWED_ORIGINS.includes(origin) || 
-         origin.endsWith('.lovable.app') || 
-         origin.endsWith('.lovableproject.com');
-}
-
-function getCorsHeaders(origin: string) {
-  return {
-    'Access-Control-Allow-Origin': origin,
-    'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
-    'Access-Control-Allow-Methods': 'POST, OPTIONS',
-  };
-}
 
 interface ContactSubmission {
   name: string;
@@ -209,7 +196,10 @@ serve(async (req) => {
       timeZone: 'UTC',
     });
 
-    try {
+    if (!RESEND_API_KEY) {
+      // The submission is saved; without a key no request is made to the e-mail provider.
+      console.error('Email notification not configured (RESEND_API_KEY missing); submission saved');
+    } else try {
       const emailHtml = `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <h2 style="color: #333;">New Contact Form Submission</h2>
@@ -217,24 +207,24 @@ serve(async (req) => {
           <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
             <tr>
               <td style="padding: 10px; border-bottom: 1px solid #eee; font-weight: bold; width: 120px;">Name:</td>
-              <td style="padding: 10px; border-bottom: 1px solid #eee;">${name}</td>
+              <td style="padding: 10px; border-bottom: 1px solid #eee;">${escapeHtml(name)}</td>
             </tr>
             <tr>
               <td style="padding: 10px; border-bottom: 1px solid #eee; font-weight: bold;">Email:</td>
-              <td style="padding: 10px; border-bottom: 1px solid #eee;"><a href="mailto:${email}">${email}</a></td>
+              <td style="padding: 10px; border-bottom: 1px solid #eee;"><a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></td>
             </tr>
             <tr>
               <td style="padding: 10px; border-bottom: 1px solid #eee; font-weight: bold;">Company:</td>
-              <td style="padding: 10px; border-bottom: 1px solid #eee;">${company || 'Not provided'}</td>
+              <td style="padding: 10px; border-bottom: 1px solid #eee;">${company ? escapeHtml(company) : 'Not provided'}</td>
             </tr>
             <tr>
               <td style="padding: 10px; border-bottom: 1px solid #eee; font-weight: bold;">Subject:</td>
-              <td style="padding: 10px; border-bottom: 1px solid #eee;">${subject}</td>
+              <td style="padding: 10px; border-bottom: 1px solid #eee;">${escapeHtml(subject)}</td>
             </tr>
           </table>
           
           <h3 style="color: #333; margin-top: 30px;">Message:</h3>
-          <div style="background: #f9f9f9; padding: 20px; border-radius: 8px; white-space: pre-wrap;">${message}</div>
+          <div style="background: #f9f9f9; padding: 20px; border-radius: 8px; white-space: pre-wrap;">${escapeHtml(message)}</div>
           
           <p style="color: #666; font-size: 12px; margin-top: 30px;">
             Submitted: ${submittedAt} UTC
@@ -242,7 +232,7 @@ serve(async (req) => {
         </div>
       `;
 
-      const emailResponse = await fetch('https://api.resend.com/emails', {
+      const emailResponse = await fetch(RESEND_API_URL, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${RESEND_API_KEY}`,
@@ -251,7 +241,7 @@ serve(async (req) => {
         body: JSON.stringify({
           from: 'OptiBay AI Contact <no-reply@mail.optibayai.com>',
           to: ['support@optibayai.com'],
-          subject: `[Contact Form] ${subject} from ${name}`,
+          subject: `[Contact Form] ${subject} from ${name.replace(/[\r\n]+/g, " ")}`,
           html: emailHtml,
         }),
       });

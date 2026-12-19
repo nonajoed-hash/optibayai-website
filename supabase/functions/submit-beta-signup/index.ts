@@ -1,30 +1,8 @@
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
+import { getCorsHeaders, isOriginAllowed } from "../_shared/cors.ts";
 
 // Target edge function in the OTHER project (OptiBay App) - read from secret
 const TARGET_ENDPOINT = Deno.env.get('TARGET_BETA_SIGNUP_ENDPOINT') || '';
-
-// Strict CORS - only these origins are allowed
-const ALLOWED_ORIGINS = [
-  'https://optibayai.com',
-  'https://www.optibayai.com',
-  'http://localhost:5173',
-  'http://localhost:8080',
-];
-
-function isOriginAllowed(origin: string | null): boolean {
-  if (!origin) return false;
-  return ALLOWED_ORIGINS.includes(origin) || 
-         origin.endsWith('.lovable.app') || 
-         origin.endsWith('.lovableproject.com');
-}
-
-function getCorsHeaders(origin: string) {
-  return {
-    'Access-Control-Allow-Origin': origin,
-    'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
-    'Access-Control-Allow-Methods': 'POST, OPTIONS',
-  };
-}
 
 serve(async (req) => {
   const origin = req.headers.get('origin');
@@ -43,6 +21,15 @@ serve(async (req) => {
   // Handle CORS preflight
   if (req.method === 'OPTIONS') {
     return new Response(null, { headers: corsHeaders });
+  }
+
+  // Explicit configuration: without a target the request is refused, never sent somewhere else.
+  if (!TARGET_ENDPOINT) {
+    console.error('TARGET_BETA_SIGNUP_ENDPOINT is not configured');
+    return new Response(
+      JSON.stringify({ error: 'Beta signup is temporarily unavailable' }),
+      { status: 503, headers: { ...corsHeaders, 'Content-Type': 'application/json' } }
+    );
   }
 
   try {
